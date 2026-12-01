@@ -31,6 +31,11 @@ Both figures use the manuscript's original plotting code.
 
 [Supplementary attribution strip gallery](supplementary-figures/README.md) shows the paired attribution maps for all seven checkpoints. [Aggregate supporting figures](supporting/aggregate-figures/README.md) are indexed separately.
 
+Version 1.0.4 aligns Figure 2's Focus pointer with Appendix B and clarifies
+that the marks at zero in Figure 3 denote zero clean-repeat total variation,
+not raw-map identity. The numerical results are unchanged. The seven
+supplementary strips show the attribution heatmaps without input photographs.
+
 ## Citation and license
 
 See [citation metadata](CITATION.cff). Data: [CC BY 4.0](LICENSE-DATA.md). Code: [MIT](LICENSE).

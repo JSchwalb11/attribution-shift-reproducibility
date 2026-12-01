@@ -66,6 +66,5 @@ The reproduction does not repeat original measurement acquisition. The
 publication illustrations, not inputs to the reproduction.
 [Design and source provenance](design/) identifies the fixed cohort,
 configuration roster, source hashes and original study-created visible-region
-annotations. The gallery displays input photographs only within the publication
-illustrations; standalone source photographs, upstream annotations, original
+annotations. Third-party photographs, upstream annotations, original
 attribution arrays and model weights are not redistributed.

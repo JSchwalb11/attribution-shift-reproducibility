@@ -173,7 +173,7 @@ def paired_panel(fig, rows, mosaic_pairs):
           7.35, color=QUIET)
     label(fig, .06, .30, "27 metrics include all 50 images. IROF includes 48. Consistency and relative representation stability include 29.",
           7.35, color=QUIET)
-    label(fig, .06, .10, f"Focus (metric 31) uses 2×2 mosaics. Both conditions yielded scores for {mosaic_pairs:,} mosaic pairs.",
+    label(fig, .06, .10, f"Focus (metric 31) uses 2×2 mosaics. Both conditions yielded scores for {mosaic_pairs:,} mosaic pairs (Appendix B).",
           7.35, color=INK)
 
 

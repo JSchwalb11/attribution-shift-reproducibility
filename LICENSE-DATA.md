@@ -16,7 +16,5 @@ Third-party source photographs and annotations, model weights, external
 software, and other upstream material are not relicensed by this deposit.
 The repository includes source identifiers and hashes for provenance, not a
 distribution of the upstream image dataset or its annotations.
-Input photographs shown within the supplementary figure panels are not
-covered by this data license.
 
 Original analysis software is licensed separately under MIT; see `LICENSE`.
