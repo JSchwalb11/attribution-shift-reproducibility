@@ -1,0 +1,660 @@
+{
+  "coordinate_frame": {
+    "width": 224,
+    "height": 224,
+    "origin": "upper-left",
+    "box_fields": [
+      "left",
+      "top",
+      "right",
+      "bottom"
+    ],
+    "upper_bounds": "exclusive",
+    "interpretation": "Union of rectangles on the common resized-image reference grid; not a pixel-precise object segmentation."
+  },
+  "reference_protocol": "Original study-created visible-object bounding geometry only; no published annotation-derived geometry.",
+  "regions": [
+    {
+      "image_id": "cassette_player_12",
+      "source_image_id": "n02979186_11782",
+      "object_label": "cassette player",
+      "object_synset": "n02979186",
+      "boxes_xyxy": [
+        [
+          24,
+          48,
+          202,
+          162
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "cassette_player_13",
+      "source_image_id": "n02979186_5970",
+      "object_label": "cassette player",
+      "object_synset": "n02979186",
+      "boxes_xyxy": [
+        [
+          4,
+          4,
+          210,
+          205
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "cassette_player_14",
+      "source_image_id": "n02979186_26120",
+      "object_label": "cassette player",
+      "object_synset": "n02979186",
+      "boxes_xyxy": [
+        [
+          45,
+          8,
+          175,
+          116
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "chain_saw_17",
+      "source_image_id": "n03000684_12052",
+      "object_label": "chain saw",
+      "object_synset": "n03000684",
+      "boxes_xyxy": [
+        [
+          13,
+          13,
+          224,
+          111
+        ],
+        [
+          81,
+          25,
+          169,
+          115
+        ],
+        [
+          100,
+          99,
+          140,
+          224
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "chain_saw_18",
+      "source_image_id": "n03000684_16151",
+      "object_label": "chain saw",
+      "object_synset": "n03000684",
+      "boxes_xyxy": [
+        [
+          0,
+          66,
+          222,
+          184
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "church_20",
+      "source_image_id": "n03028079_35911",
+      "object_label": "church",
+      "object_synset": "n03028079",
+      "boxes_xyxy": [
+        [
+          4,
+          16,
+          220,
+          222
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "church_21",
+      "source_image_id": "n03028079_53551",
+      "object_label": "church",
+      "object_synset": "n03028079",
+      "boxes_xyxy": [
+        [
+          97,
+          36,
+          190,
+          193
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "church_23",
+      "source_image_id": "n03028079_4572",
+      "object_label": "church",
+      "object_synset": "n03028079",
+      "boxes_xyxy": [
+        [
+          0,
+          17,
+          224,
+          220
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "church_24",
+      "source_image_id": "n03028079_15262",
+      "object_label": "church",
+      "object_synset": "n03028079",
+      "boxes_xyxy": [
+        [
+          41,
+          33,
+          203,
+          214
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "english_springer_5",
+      "source_image_id": "n02102040_2941",
+      "object_label": "english springer",
+      "object_synset": "n02102040",
+      "boxes_xyxy": [
+        [
+          39,
+          23,
+          188,
+          221
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "english_springer_7",
+      "source_image_id": "n02102040_1791",
+      "object_label": "english springer",
+      "object_synset": "n02102040",
+      "boxes_xyxy": [
+        [
+          0,
+          36,
+          150,
+          224
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "french_horn_28",
+      "source_image_id": "n03394916_44800",
+      "object_label": "french horn",
+      "object_synset": "n03394916",
+      "boxes_xyxy": [
+        [
+          0,
+          0,
+          224,
+          224
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": true
+    },
+    {
+      "image_id": "french_horn_29",
+      "source_image_id": "n03394916_37991",
+      "object_label": "french horn",
+      "object_synset": "n03394916",
+      "boxes_xyxy": [
+        [
+          58,
+          0,
+          224,
+          224
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "garbage_truck_30",
+      "source_image_id": "n03417042_18601",
+      "object_label": "garbage truck",
+      "object_synset": "n03417042",
+      "boxes_xyxy": [
+        [
+          15,
+          58,
+          205,
+          178
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "garbage_truck_33",
+      "source_image_id": "n03417042_21210",
+      "object_label": "garbage truck",
+      "object_synset": "n03417042",
+      "boxes_xyxy": [
+        [
+          9,
+          43,
+          179,
+          169
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "gas_pump_35",
+      "source_image_id": "n03425413_7582",
+      "object_label": "gas pump",
+      "object_synset": "n03425413",
+      "boxes_xyxy": [
+        [
+          0,
+          0,
+          224,
+          224
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": true
+    },
+    {
+      "image_id": "gas_pump_36",
+      "source_image_id": "n03425413_9051",
+      "object_label": "gas pump",
+      "object_synset": "n03425413",
+      "boxes_xyxy": [
+        [
+          46,
+          89,
+          62,
+          127
+        ],
+        [
+          84,
+          81,
+          115,
+          129
+        ],
+        [
+          165,
+          91,
+          177,
+          127
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "gas_pump_38",
+      "source_image_id": "n03425413_4750",
+      "object_label": "gas pump",
+      "object_synset": "n03425413",
+      "boxes_xyxy": [
+        [
+          97,
+          62,
+          174,
+          182
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "golf_ball_40",
+      "source_image_id": "n03445777_3142",
+      "object_label": "golf ball",
+      "object_synset": "n03445777",
+      "boxes_xyxy": [
+        [
+          38,
+          163,
+          89,
+          197
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "golf_ball_41",
+      "source_image_id": "n03445777_2041",
+      "object_label": "golf ball",
+      "object_synset": "n03445777",
+      "boxes_xyxy": [
+        [
+          14,
+          37,
+          97,
+          122
+        ],
+        [
+          90,
+          2,
+          173,
+          86
+        ],
+        [
+          134,
+          74,
+          218,
+          159
+        ],
+        [
+          6,
+          123,
+          87,
+          205
+        ],
+        [
+          83,
+          141,
+          166,
+          222
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "golf_ball_42",
+      "source_image_id": "n03445777_13680",
+      "object_label": "golf ball",
+      "object_synset": "n03445777",
+      "boxes_xyxy": [
+        [
+          79,
+          101,
+          125,
+          168
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "golf_ball_43",
+      "source_image_id": "n03445777_16150",
+      "object_label": "helicopter",
+      "object_synset": null,
+      "boxes_xyxy": [
+        [
+          85,
+          42,
+          168,
+          73
+        ]
+      ],
+      "source_type": "study_created_visible_object_region",
+      "source_record": "Study helicopter visibility and geometry adjudication",
+      "geometry_note": "The author identified the visible helicopter; its geometry was visually placed and checked against the source photograph.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "golf_ball_44",
+      "source_image_id": "n03445777_9771",
+      "object_label": "golf ball",
+      "object_synset": "n03445777",
+      "boxes_xyxy": [
+        [
+          36,
+          22,
+          111,
+          115
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "parachute_45",
+      "source_image_id": "n03888257_28011",
+      "object_label": "parachute",
+      "object_synset": "n03888257",
+      "boxes_xyxy": [
+        [
+          158,
+          33,
+          211,
+          73
+        ],
+        [
+          83,
+          86,
+          141,
+          118
+        ],
+        [
+          96,
+          127,
+          148,
+          155
+        ],
+        [
+          25,
+          188,
+          73,
+          211
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "parachute_46",
+      "source_image_id": "n03888257_12491",
+      "object_label": "parachute",
+      "object_synset": "n03888257",
+      "boxes_xyxy": [
+        [
+          196,
+          12,
+          207,
+          32
+        ],
+        [
+          148,
+          69,
+          162,
+          87
+        ],
+        [
+          9,
+          83,
+          27,
+          101
+        ],
+        [
+          66,
+          121,
+          79,
+          139
+        ],
+        [
+          63,
+          179,
+          84,
+          211
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "parachute_47",
+      "source_image_id": "n03888257_1222",
+      "object_label": "parachute",
+      "object_synset": "n03888257",
+      "boxes_xyxy": [
+        [
+          156,
+          58,
+          192,
+          78
+        ],
+        [
+          128,
+          94,
+          162,
+          110
+        ],
+        [
+          100,
+          130,
+          139,
+          148
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "parachute_49",
+      "source_image_id": "n03888257_12331",
+      "object_label": "parachute",
+      "object_synset": "n03888257",
+      "boxes_xyxy": [
+        [
+          12,
+          17,
+          86,
+          130
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "tench_0",
+      "source_image_id": "n01440764_8052",
+      "object_label": "tench",
+      "object_synset": "n01440764",
+      "boxes_xyxy": [
+        [
+          31,
+          50,
+          183,
+          217
+        ]
+      ],
+      "source_type": "study_created_group_envelope",
+      "source_record": "Study overlapping-fish group proposal/adjudication",
+      "geometry_note": "Author-confirmed fish visibility; the proposed group rectangle encloses overlapping individuals and background. Individual extents are unresolved; independent validation of the geometry was not established.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "tench_1",
+      "source_image_id": "n01440764_11650",
+      "object_label": "tench",
+      "object_synset": "n01440764",
+      "boxes_xyxy": [
+        [
+          38,
+          87,
+          209,
+          176
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    },
+    {
+      "image_id": "tench_2",
+      "source_image_id": "n01440764_10110",
+      "object_label": "tench",
+      "object_synset": "n01440764",
+      "boxes_xyxy": [
+        [
+          53,
+          133,
+          177,
+          207
+        ]
+      ],
+      "source_type": "study_created_reviewed_region",
+      "source_record": "Study visual-box review",
+      "geometry_note": "Study visual proposal endorsed by the author with the group of reviewed boxes; not independently validated per box.",
+      "covers_full_grid": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "n_draws": 42,
+  "condition": "clean",
+  "seed_role": "all",
+  "photos": "all 50",
+  "structural_metrics": [
+    "AverageSensitivity",
+    "Complexity",
+    "Consistency",
+    "Continuity",
+    "EffectiveComplexity",
+    "IROF",
+    "InputInvariance",
+    "LocalLipschitzEstimate",
+    "MaxSensitivity",
+    "MonotonicityNguyen",
+    "RegionPerturbation",
+    "RelativeInputStability",
+    "RelativeOutputStability",
+    "RelativeRepresentationStability",
+    "Sensitivity",
+    "Sparseness",
+    "Sufficiency"
+  ],
+  "design_sha256": "74946b158eb509264a80fbd7e1c97e4f7ca215145c4f12e4b68c68a092e5224d",
+  "coverage_shards": 294,
+  "coverage_rows": 5924100,
+  "coverage_numeric": 4853114
+}

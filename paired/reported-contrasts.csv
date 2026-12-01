@@ -1,0 +1,7 @@
+comparison,unit,estimate,ci_lower,ci_upper
+Sparseness minus entropy (paired own support),rho,0.001,-0.015,0.017
+Localization AUC minus sparseness (matched eight),rho,0.016,-0.056,0.084
+Entropy minus thresholded support (fixed review yield),percentage points,5.80,2.21,7.13
+Entropy minus thresholded support (fixed review recall),percentage points,3.02,1.18,3.68
+Entropy minus thresholded support (fixed review recall excluding both LIME configurations),percentage points,8.88,2.89,11.15
+Negative IROF incidence (paired condition minus clean),percentage points,55.26,49.23,61.59

@@ -1,0 +1,36 @@
+{
+  "undefined_by_method": {
+    "FeatureAblation4x4": 39,
+    "GradCAM": 61
+  },
+  "matched_finite_pairs": 191033,
+  "leading_methods_checkpoint_counts": [
+    {
+      "condition": "clean",
+      "Lime4x4": 6,
+      "FeatureAblation4x4": 1
+    },
+    {
+      "condition": "perturbed",
+      "Lime4x4": 6,
+      "FeatureAblation4x4": 1
+    }
+  ],
+  "printed_example": {
+    "model": "ConvNeXt V2 Nano",
+    "method": "Integrated Gradients",
+    "matched_count": 2100,
+    "clean_mean": 0.6204230915313653,
+    "perturbed_mean": 0.6178038400192907,
+    "change_ci95_low": -0.0033237700665704,
+    "change_ci95_high": -0.0019301898517032,
+    "leave_one_source_out_min_change": -0.0089397255722182,
+    "leave_one_source_out_max_change": 0.0002475355427167
+  },
+  "printed_leader_example": {
+    "model": "MobileNetV2",
+    "method": "Feature Ablation (4x4)",
+    "clean_mean": 0.9194385366037874,
+    "perturbed_mean": 0.9114672711827289
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Numerical evidence and analysis for Which metrics track attribution shift, and at what cost?",
+  "version": "1.0.0",
+  "upload_type": "dataset",
+  "description": "Compact measured clean-image attribution tracking evidence and manuscript-level pooled numerical summaries supporting the attribution-shift study. Includes analysis code, result consistency checks, registered design metadata and provenance, and 30 original study-created visible-object reference regions. The detailed clean analysis is reproducible from the deposited observations; other results are supplied as publication-level aggregates. No original or transformed image pixels, upstream annotation geometry, model weights, or full acquisition workflow are included. Original numerical and descriptive data are CC BY 4.0; original analysis code is separately MIT-licensed as documented in LICENSE and LICENSE-DATA.md.",
+  "creators": [
+    {"name": "Schwalb, Joseph", "orcid": "0000-0003-3178-404X", "affiliation": "The University of Alabama in Huntsville"},
+    {"name": "Jain, Lakshitha", "orcid": "0009-0009-3837-153X", "affiliation": "Independent Researcher"},
+    {"name": "Menon, Vineetha", "orcid": "0000-0001-6916-5346", "affiliation": "The University of Alabama in Huntsville"},
+    {"name": "Loyd, Nicholas", "orcid": "0000-0002-0335-3819", "affiliation": "The University of Alabama in Huntsville"}
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": ["explainable AI", "attribution shift", "evaluation metrics", "decision support", "reproducibility"],
+  "language": "eng"
+}

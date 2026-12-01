@@ -1,0 +1,11 @@
+population,metric,large_shifts,missed,miss_rate_percent,fixed_review_recall_percent
+Excluding fine-grid LIME,Entropy,6853,4955,72.30,
+Excluding fine-grid LIME,Thresholded support,6853,6459,94.25,
+Excluding both LIME configurations,Entropy,5116,,70.97,15.25
+Excluding both LIME configurations,Thresholded support,5116,,96.23,6.37
+All pairs with unchanged predicted class,Entropy,5596,,74.84,
+All pairs with unchanged predicted class,Thresholded support,5596,,90.12,
+All pairs with changed predicted class,Entropy,12772,,84.48,
+All pairs with changed predicted class,Thresholded support,12772,,93.04,
+Randomized boundary ties,Entropy,18368,,81.5,
+Randomized boundary ties,Thresholded support,18368,,91.2,

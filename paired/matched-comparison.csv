@@ -1,0 +1,8 @@
+metric,paired_observations,mean_spearman_rho,ci_lower,ci_upper
+Localization AUC,158900,0.334,0.259,0.394
+Relevance mass accuracy,158900,0.308,0.226,0.374
+Relevance rank accuracy,158900,0.234,0.165,0.292
+Top-K intersection,158900,0.206,0.161,0.246
+Pointing Game,158900,0.164,0.135,0.191
+Entropy,158900,0.319,,
+Sparseness,158900,0.318,,

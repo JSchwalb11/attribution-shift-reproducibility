@@ -1,0 +1,15 @@
+{
+  "title": "Which metrics track attribution shift, and at what cost?",
+  "measurement_engine": "I2 audit, frozen registered study snapshot",
+  "measurement_source_signature_sha256": "ca3bca97ca116da301378cdff18cfe2c033df362e4269dcf5588abac55050393",
+  "registered_design_sha256": "74946b158eb509264a80fbd7e1c97e4f7ca215145c4f12e4b68c68a092e5224d",
+  "photo_count": 50,
+  "classes": 10,
+  "checkpoints": 7,
+  "draws": 42,
+  "explainer_configurations": 13,
+  "criteria": 31,
+  "verified_shards": 588,
+  "scheduled_observations_accounted_for": 11848200,
+  "note": "The complete run accounting is not a count of finite valid scores. This release shares clean numerical evidence and publication-level aggregate statistics, not the original acquisition pipeline or input images."
+}

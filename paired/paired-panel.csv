@@ -1,0 +1,31 @@
+metric,reference,paired_observations,reported_mean_spearman_rho,q025,q25,median,q75,q975
+AverageSensitivity,primary score,191100,,0.144,0.168,0.181,0.194,0.218
+Consistency,primary score,52962,,0.218,0.255,0.273,0.290,0.320
+Continuity,primary score,191100,,0.143,0.167,0.179,0.191,0.214
+FeatureAgreement,primary score,176400,,0.061,0.079,0.088,0.097,0.113
+IROF,primary score,84114,0.113,0.060,0.092,0.108,0.125,0.161
+Infidelity,primary score,161700,,0.096,0.114,0.124,0.134,0.152
+InputInvariance,primary score,61550,,0.038,0.060,0.072,0.084,0.110
+LocalLipschitzEstimate,primary score,191100,,0.144,0.167,0.179,0.191,0.214
+MaxSensitivity,primary score,191100,,0.204,0.220,0.228,0.236,0.251
+MonotonicityNguyen,primary score,190727,,-0.007,0.012,0.021,0.031,0.049
+PairwiseRankAgreement,primary score,176400,,0.060,0.076,0.085,0.094,0.109
+RankAgreement,primary score,176400,,-0.011,0.004,0.012,0.020,0.034
+RankCorrelation,primary score,176400,,0.060,0.077,0.086,0.094,0.110
+RegionPerturbation,primary score,191100,,-0.052,-0.020,-0.003,0.015,0.050
+RelativeInputStability,primary score,191100,,-0.007,0.042,0.068,0.096,0.148
+RelativeOutputStability,primary score,191100,,0.040,0.064,0.076,0.088,0.111
+RelativeRepresentationStability,primary score,52962,,-0.013,0.040,0.066,0.092,0.142
+Sensitivity,primary score,191100,,0.190,0.206,0.214,0.222,0.237
+SignRankAgreement,primary score,161700,,0.078,0.097,0.107,0.116,0.134
+SignedRankAgreement,primary score,161700,,-0.010,0.007,0.017,0.026,0.044
+Complexity,primary score,191100,0.325,0.292,0.310,0.320,0.331,0.351
+EffectiveComplexity,primary score,160050,,0.048,0.087,0.107,0.127,0.166
+Sparseness,primary score,191100,0.325,0.296,0.313,0.321,0.330,0.346
+Sufficiency,primary score,184950,,-0.027,-0.006,0.004,0.015,0.035
+AUC,reviewed visible object,191100,0.318,0.244,0.292,0.316,0.338,0.374
+PointingGame,reviewed visible object,186900,,0.132,0.150,0.159,0.168,0.185
+RelevanceMassAccuracy,reviewed visible object,191100,,0.218,0.270,0.296,0.321,0.361
+RelevanceRankAccuracy,reviewed visible object,191100,,0.153,0.196,0.218,0.239,0.274
+TopKIntersection,reviewed visible object,191100,,0.151,0.178,0.192,0.206,0.232
+Completeness,primary score,147000,,-0.064,-0.043,-0.032,-0.020,0.002

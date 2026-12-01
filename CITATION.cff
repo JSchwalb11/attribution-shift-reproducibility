@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use the numerical evidence in this repository, please cite the archived dataset version and associated article."
+type: dataset
+title: "Numerical evidence and analysis for Which metrics track attribution shift, and at what cost?"
+version: "1.0.0"
+authors:
+  - family-names: Schwalb
+    given-names: Joseph
+    orcid: "https://orcid.org/0000-0003-3178-404X"
+    affiliation: "The University of Alabama in Huntsville"
+  - family-names: Jain
+    given-names: Lakshitha
+    orcid: "https://orcid.org/0009-0009-3837-153X"
+    affiliation: "Independent Researcher"
+  - family-names: Menon
+    given-names: Vineetha
+    orcid: "https://orcid.org/0000-0001-6916-5346"
+    affiliation: "The University of Alabama in Huntsville"
+  - family-names: Loyd
+    given-names: Nicholas
+    orcid: "https://orcid.org/0000-0002-0335-3819"
+    affiliation: "The University of Alabama in Huntsville"
+license: CC-BY-4.0
+repository-code: "https://github.com/JSchwalb11/attribution-shift-reproducibility"

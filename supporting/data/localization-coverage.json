@@ -1,0 +1,9 @@
+{
+  "metrics": 5,
+  "conditions": 2,
+  "target_class_count_per_metric_condition": 164892,
+  "visible_object_count_per_metric_condition": 191100,
+  "extra_matching_class_per_metric_condition": 3822,
+  "extra_different_or_unassigned_class_per_metric_condition": 22386,
+  "all_five_means_declined_excluding_full_frame": true
+}

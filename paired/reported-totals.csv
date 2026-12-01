@@ -1,0 +1,11 @@
+description,value
+Total paired observations,191100
+Large shifts,18368
+Large shifts percentage,9.61
+Large shifts excluding fine-grid LIME,6853
+Large shifts from fine-grid LIME,11515
+Large shifts excluding both LIME configurations,5116
+Total paired tracking blocks,3822
+Matched eight blocks with nonconstant score changes,3178
+Matched eight blocks with constant score changes,644
+Matched eight paired observations,158900

@@ -1,0 +1,417 @@
+analysis,metric,paper_label,category,model,mean_rho,mean_pair_ms,n_pair_blocks,n_scheduled_pair_blocks,n_draws,n_shards,nondominated
+matched,AverageSensitivity,Average Sensitivity,stability,all,-0.021737107908215,758.9475322075041,22050,22932,42,294,False
+matched,AverageSensitivity,Average Sensitivity,stability,facebook/convnextv2-nano-1k-224,0.0055463965148836,750.5167945867342,3142,3276,42,42,False
+matched,AverageSensitivity,Average Sensitivity,stability,facebook/dinov2-small-imagenet1k-1-layer,0.0146190265862004,986.5604480752456,3119,3276,42,42,False
+matched,AverageSensitivity,Average Sensitivity,stability,google/mobilenet_v2_1.0_224,-0.075473667376248,404.3882514174224,3074,3276,42,42,False
+matched,AverageSensitivity,Average Sensitivity,stability,microsoft/resnet-50,-0.0954304905277161,474.5121009111408,3213,3276,42,42,False
+matched,AverageSensitivity,Average Sensitivity,stability,microsoft/swin-tiny-patch4-window7-224,0.104771497201463,669.2602392886197,3204,3276,42,42,False
+matched,AverageSensitivity,Average Sensitivity,stability,resnet18,-0.1028785771268956,270.5079372799866,3091,3276,42,42,False
+matched,AverageSensitivity,Average Sensitivity,stability,vit_b_16,-0.0033139406291927,1756.886953893379,3207,3276,42,42,False
+matched,Complexity,Complexity,complexity,all,0.3741716909804326,0.3954996488599994,22050,22932,42,294,True
+matched,Complexity,Complexity,complexity,facebook/convnextv2-nano-1k-224,0.3708689616582747,0.4040093477171854,3142,3276,42,42,True
+matched,Complexity,Complexity,complexity,facebook/dinov2-small-imagenet1k-1-layer,0.4037892798523221,0.3985322892861987,3119,3276,42,42,True
+matched,Complexity,Complexity,complexity,google/mobilenet_v2_1.0_224,0.3141951317725094,0.389590915375447,3074,3276,42,42,True
+matched,Complexity,Complexity,complexity,microsoft/resnet-50,0.3040504664251062,0.3948988660392113,3213,3276,42,42,True
+matched,Complexity,Complexity,complexity,microsoft/swin-tiny-patch4-window7-224,0.4411175250260316,0.3934319349064684,3204,3276,42,42,True
+matched,Complexity,Complexity,complexity,resnet18,0.343068635198523,0.395389926340514,3091,3276,42,42,True
+matched,Complexity,Complexity,complexity,vit_b_16,0.4421118369302613,0.3926442623549707,3207,3276,42,42,True
+matched,Consistency,Consistency,stability,all,0.1263097006898137,54.34073497314952,22050,22932,42,294,False
+matched,Consistency,Consistency,stability,facebook/convnextv2-nano-1k-224,0.2080874367284695,56.12912487787236,3142,3276,42,42,False
+matched,Consistency,Consistency,stability,facebook/dinov2-small-imagenet1k-1-layer,0.1006339823029196,63.108901519486366,3119,3276,42,42,False
+matched,Consistency,Consistency,stability,google/mobilenet_v2_1.0_224,0.0742342330908454,44.69540336641876,3074,3276,42,42,False
+matched,Consistency,Consistency,stability,microsoft/resnet-50,0.0556176104651971,46.94395190498367,3213,3276,42,42,False
+matched,Consistency,Consistency,stability,microsoft/swin-tiny-patch4-window7-224,0.2440010786795145,76.10699530172558,3204,3276,42,42,False
+matched,Consistency,Consistency,stability,resnet18,0.0625641374049921,25.78606123630603,3091,3276,42,42,False
+matched,Consistency,Consistency,stability,vit_b_16,0.1390294261567579,67.6147066052539,3207,3276,42,42,False
+matched,Continuity,Continuity,stability,all,-0.023624676533227,7.319739120311778,22050,22932,42,294,False
+matched,Continuity,Continuity,stability,facebook/convnextv2-nano-1k-224,-0.0037493323533333,7.505689999767554,3142,3276,42,42,False
+matched,Continuity,Continuity,stability,facebook/dinov2-small-imagenet1k-1-layer,0.0138303266598711,7.387971157400308,3119,3276,42,42,False
+matched,Continuity,Continuity,stability,google/mobilenet_v2_1.0_224,-0.0777453473921864,7.208659379353351,3074,3276,42,42,False
+matched,Continuity,Continuity,stability,microsoft/resnet-50,-0.0937103242804193,7.306206470351218,3213,3276,42,42,False
+matched,Continuity,Continuity,stability,microsoft/swin-tiny-patch4-window7-224,0.0993906529002613,7.307406377772478,3204,3276,42,42,False
+matched,Continuity,Continuity,stability,resnet18,-0.1012896480011438,7.133946734086813,3091,3276,42,42,False
+matched,Continuity,Continuity,stability,vit_b_16,-0.0020990632656389,7.388293723450729,3207,3276,42,42,False
+matched,EffectiveComplexity,Effective Complexity,complexity,all,0.2976508041716758,0.1228008422151659,22050,22932,42,294,True
+matched,EffectiveComplexity,Effective Complexity,complexity,facebook/convnextv2-nano-1k-224,0.3007050072798323,0.1250724485786572,3142,3276,42,42,True
+matched,EffectiveComplexity,Effective Complexity,complexity,facebook/dinov2-small-imagenet1k-1-layer,0.2804232789967703,0.1230771388069553,3119,3276,42,42,True
+matched,EffectiveComplexity,Effective Complexity,complexity,google/mobilenet_v2_1.0_224,0.3118575827120947,0.1213367781171398,3074,3276,42,42,True
+matched,EffectiveComplexity,Effective Complexity,complexity,microsoft/resnet-50,0.2543273260911663,0.1224945337318723,3213,3276,42,42,True
+matched,EffectiveComplexity,Effective Complexity,complexity,microsoft/swin-tiny-patch4-window7-224,0.2685601756375773,0.1222253738067504,3204,3276,42,42,True
+matched,EffectiveComplexity,Effective Complexity,complexity,resnet18,0.3222344235868563,0.1228942289158538,3091,3276,42,42,True
+matched,EffectiveComplexity,Effective Complexity,complexity,vit_b_16,0.3454478348974334,0.1225053935489327,3207,3276,42,42,True
+matched,IROF,IROF,faithfulness,all,0.1505178191974099,76.79165114001107,22050,22932,42,294,False
+matched,IROF,IROF,faithfulness,facebook/convnextv2-nano-1k-224,0.1082845861751745,87.47660308566543,3142,3276,42,42,False
+matched,IROF,IROF,faithfulness,facebook/dinov2-small-imagenet1k-1-layer,0.1823725450254321,80.22575864490508,3119,3276,42,42,False
+matched,IROF,IROF,faithfulness,google/mobilenet_v2_1.0_224,0.1349940069418108,63.68182204386045,3074,3276,42,42,False
+matched,IROF,IROF,faithfulness,microsoft/resnet-50,0.1834707480008238,69.01480713535636,3213,3276,42,42,False
+matched,IROF,IROF,faithfulness,microsoft/swin-tiny-patch4-window7-224,0.1396178739629374,88.02980006826913,3204,3276,42,42,False
+matched,IROF,IROF,faithfulness,resnet18,0.1390400753624313,51.03949360960429,3091,3276,42,42,False
+matched,IROF,IROF,faithfulness,vit_b_16,0.1658448989132596,98.0732733924168,3207,3276,42,42,False
+matched,LocalLipschitzEstimate,Local Lipschitz Estimate,stability,all,-0.0236525787797274,8.80905518180195,22050,22932,42,294,False
+matched,LocalLipschitzEstimate,Local Lipschitz Estimate,stability,facebook/convnextv2-nano-1k-224,-0.0037945467835191,9.109850246841066,3142,3276,42,42,False
+matched,LocalLipschitzEstimate,Local Lipschitz Estimate,stability,facebook/dinov2-small-imagenet1k-1-layer,0.0137994766296481,8.882881224023606,3119,3276,42,42,False
+matched,LocalLipschitzEstimate,Local Lipschitz Estimate,stability,google/mobilenet_v2_1.0_224,-0.0778947966733452,8.617875680953555,3074,3276,42,42,False
+matched,LocalLipschitzEstimate,Local Lipschitz Estimate,stability,microsoft/resnet-50,-0.0937906246449158,8.7686584362226,3213,3276,42,42,False
+matched,LocalLipschitzEstimate,Local Lipschitz Estimate,stability,microsoft/swin-tiny-patch4-window7-224,0.0994165930462691,8.683763262976498,3204,3276,42,42,False
+matched,LocalLipschitzEstimate,Local Lipschitz Estimate,stability,resnet18,-0.1013155439236429,8.696331220445684,3091,3276,42,42,False
+matched,LocalLipschitzEstimate,Local Lipschitz Estimate,stability,vit_b_16,-0.0019886091085859,8.904026201150653,3207,3276,42,42,False
+matched,MaxSensitivity,Max Sensitivity,stability,all,0.0763317498548884,758.1295556886294,22050,22932,42,294,False
+matched,MaxSensitivity,Max Sensitivity,stability,facebook/convnextv2-nano-1k-224,0.1102117967693873,743.4818590026788,3142,3276,42,42,False
+matched,MaxSensitivity,Max Sensitivity,stability,facebook/dinov2-small-imagenet1k-1-layer,0.1111385158064203,988.1113274805656,3119,3276,42,42,False
+matched,MaxSensitivity,Max Sensitivity,stability,google/mobilenet_v2_1.0_224,0.0562012584579189,404.1474248714335,3074,3276,42,42,False
+matched,MaxSensitivity,Max Sensitivity,stability,microsoft/resnet-50,0.0227430606462786,476.8977930927472,3213,3276,42,42,False
+matched,MaxSensitivity,Max Sensitivity,stability,microsoft/swin-tiny-patch4-window7-224,0.094341028945461,668.4014671411319,3204,3276,42,42,False
+matched,MaxSensitivity,Max Sensitivity,stability,resnet18,0.0750439349032278,270.17637461739173,3091,3276,42,42,False
+matched,MaxSensitivity,Max Sensitivity,stability,vit_b_16,0.0646426534555251,1755.6906436144577,3207,3276,42,42,False
+matched,MonotonicityNguyen,Monotonicity (Nguyen),faithfulness,all,0.0680065814371796,112.31838976584253,22050,22932,42,294,False
+matched,MonotonicityNguyen,Monotonicity (Nguyen),faithfulness,facebook/convnextv2-nano-1k-224,0.01641985684384,134.68424314410402,3142,3276,42,42,False
+matched,MonotonicityNguyen,Monotonicity (Nguyen),faithfulness,facebook/dinov2-small-imagenet1k-1-layer,0.0634569472880176,120.18031381218276,3119,3276,42,42,False
+matched,MonotonicityNguyen,Monotonicity (Nguyen),faithfulness,google/mobilenet_v2_1.0_224,0.0927671042962737,82.8354891902245,3074,3276,42,42,False
+matched,MonotonicityNguyen,Monotonicity (Nguyen),faithfulness,microsoft/resnet-50,0.1220896441335254,94.63049993441798,3213,3276,42,42,False
+matched,MonotonicityNguyen,Monotonicity (Nguyen),faithfulness,microsoft/swin-tiny-patch4-window7-224,0.0504030764029272,138.30123977364238,3204,3276,42,42,False
+matched,MonotonicityNguyen,Monotonicity (Nguyen),faithfulness,resnet18,0.0568154635328374,54.104924309827226,3091,3276,42,42,False
+matched,MonotonicityNguyen,Monotonicity (Nguyen),faithfulness,vit_b_16,0.0740939775628356,161.49201819649898,3207,3276,42,42,False
+matched,RegionPerturbation,Region Perturbation,faithfulness,all,0.0896804941728014,28.10632408712544,22050,22932,42,294,False
+matched,RegionPerturbation,Region Perturbation,faithfulness,facebook/convnextv2-nano-1k-224,0.035545219612692,33.0734912511119,3142,3276,42,42,False
+matched,RegionPerturbation,Region Perturbation,faithfulness,facebook/dinov2-small-imagenet1k-1-layer,0.1401690077157502,31.280824686786502,3119,3276,42,42,False
+matched,RegionPerturbation,Region Perturbation,faithfulness,google/mobilenet_v2_1.0_224,0.0463698562006927,21.285872619135255,3074,3276,42,42,False
+matched,RegionPerturbation,Region Perturbation,faithfulness,microsoft/resnet-50,0.216357492001266,23.23354025994677,3213,3276,42,42,False
+matched,RegionPerturbation,Region Perturbation,faithfulness,microsoft/swin-tiny-patch4-window7-224,0.0443259345026872,36.4028677019795,3204,3276,42,42,False
+matched,RegionPerturbation,Region Perturbation,faithfulness,resnet18,0.0630237102694197,13.4320255239524,3091,3276,42,42,False
+matched,RegionPerturbation,Region Perturbation,faithfulness,vit_b_16,0.0819722389071019,38.03564656696571,3207,3276,42,42,False
+matched,RelativeInputStability,Relative Input Stability,stability,all,-0.1360093243567919,17.69311080852623,22050,22932,42,294,False
+matched,RelativeInputStability,Relative Input Stability,stability,facebook/convnextv2-nano-1k-224,-0.1328126035274454,18.273134224944997,3142,3276,42,42,False
+matched,RelativeInputStability,Relative Input Stability,stability,facebook/dinov2-small-imagenet1k-1-layer,-0.1295293064693621,17.75478743076529,3119,3276,42,42,False
+matched,RelativeInputStability,Relative Input Stability,stability,google/mobilenet_v2_1.0_224,-0.1077701589578736,17.334888877559752,3074,3276,42,42,False
+matched,RelativeInputStability,Relative Input Stability,stability,microsoft/resnet-50,-0.1771796651195626,17.630700686627765,3213,3276,42,42,False
+matched,RelativeInputStability,Relative Input Stability,stability,microsoft/swin-tiny-patch4-window7-224,-0.0982771022365073,17.555932583523074,3204,3276,42,42,False
+matched,RelativeInputStability,Relative Input Stability,stability,resnet18,-0.136452054016249,17.56309465910154,3091,3276,42,42,False
+matched,RelativeInputStability,Relative Input Stability,stability,vit_b_16,-0.1700443801705427,17.739237197161202,3207,3276,42,42,False
+matched,RelativeOutputStability,Relative Output Stability,stability,all,0.0768749840155996,12.527290224760476,22050,22932,42,294,False
+matched,RelativeOutputStability,Relative Output Stability,stability,facebook/convnextv2-nano-1k-224,0.1128461904662591,12.71212857383679,3142,3276,42,42,False
+matched,RelativeOutputStability,Relative Output Stability,stability,facebook/dinov2-small-imagenet1k-1-layer,0.0793878549553037,12.572256351544198,3119,3276,42,42,False
+matched,RelativeOutputStability,Relative Output Stability,stability,google/mobilenet_v2_1.0_224,0.0731665706478178,12.409035572092224,3074,3276,42,42,False
+matched,RelativeOutputStability,Relative Output Stability,stability,microsoft/resnet-50,0.0218704749569877,12.544017400699952,3213,3276,42,42,False
+matched,RelativeOutputStability,Relative Output Stability,stability,microsoft/swin-tiny-patch4-window7-224,0.0775803270870523,12.383806374294752,3204,3276,42,42,False
+matched,RelativeOutputStability,Relative Output Stability,stability,resnet18,0.0885967261639233,12.526793099852842,3091,3276,42,42,False
+matched,RelativeOutputStability,Relative Output Stability,stability,vit_b_16,0.0846767438318534,12.542994201002578,3207,3276,42,42,False
+matched,RelativeRepresentationStability,Relative Representation Stability,stability,all,0.1760236274649368,65.47418858747942,22050,22932,42,294,False
+matched,RelativeRepresentationStability,Relative Representation Stability,stability,facebook/convnextv2-nano-1k-224,0.2116394665039359,69.10326782838293,3142,3276,42,42,False
+matched,RelativeRepresentationStability,Relative Representation Stability,stability,facebook/dinov2-small-imagenet1k-1-layer,0.1442906730514009,75.58012583054719,3119,3276,42,42,False
+matched,RelativeRepresentationStability,Relative Representation Stability,stability,google/mobilenet_v2_1.0_224,0.2255480622269092,55.51051587124992,3074,3276,42,42,False
+matched,RelativeRepresentationStability,Relative Representation Stability,stability,microsoft/resnet-50,0.1946072004719215,54.59657306585162,3213,3276,42,42,False
+matched,RelativeRepresentationStability,Relative Representation Stability,stability,microsoft/swin-tiny-patch4-window7-224,0.1134722391186405,92.84591155811614,3204,3276,42,42,False
+matched,RelativeRepresentationStability,Relative Representation Stability,stability,resnet18,0.1985623867539992,30.457849412565874,3091,3276,42,42,False
+matched,RelativeRepresentationStability,Relative Representation Stability,stability,vit_b_16,0.1440453641277507,80.22507654564222,3207,3276,42,42,False
+matched,Sensitivity,Sensitivity,stability,all,0.0806199458445769,7.018307338648544,22050,22932,42,294,False
+matched,Sensitivity,Sensitivity,stability,facebook/convnextv2-nano-1k-224,0.0749551119119887,7.163749391034829,3142,3276,42,42,False
+matched,Sensitivity,Sensitivity,stability,facebook/dinov2-small-imagenet1k-1-layer,0.098039953193504,7.065800914373354,3119,3276,42,42,False
+matched,Sensitivity,Sensitivity,stability,google/mobilenet_v2_1.0_224,0.0527428210282843,6.94460267963655,3074,3276,42,42,False
+matched,Sensitivity,Sensitivity,stability,microsoft/resnet-50,0.0423825631989375,6.9927764130816135,3213,3276,42,42,False
+matched,Sensitivity,Sensitivity,stability,microsoft/swin-tiny-patch4-window7-224,0.143914667975483,6.9755343656998505,3204,3276,42,42,False
+matched,Sensitivity,Sensitivity,stability,resnet18,0.0852236038453178,6.957582464589197,3091,3276,42,42,False
+matched,Sensitivity,Sensitivity,stability,vit_b_16,0.0670808997585229,7.028105142124424,3207,3276,42,42,False
+matched,Sparseness,Sparseness,complexity,all,0.261979447526227,0.5951599261525367,22050,22932,42,294,False
+matched,Sparseness,Sparseness,complexity,facebook/convnextv2-nano-1k-224,0.2374771148531514,0.6046794246825524,3142,3276,42,42,False
+matched,Sparseness,Sparseness,complexity,facebook/dinov2-small-imagenet1k-1-layer,0.3177262829650304,0.5945762075539046,3119,3276,42,42,False
+matched,Sparseness,Sparseness,complexity,google/mobilenet_v2_1.0_224,0.2174187133486662,0.5879450098730634,3074,3276,42,42,False
+matched,Sparseness,Sparseness,complexity,microsoft/resnet-50,0.2135322301949182,0.5962109530522584,3213,3276,42,42,False
+matched,Sparseness,Sparseness,complexity,microsoft/swin-tiny-patch4-window7-224,0.302437365808393,0.5934888610167175,3204,3276,42,42,False
+matched,Sparseness,Sparseness,complexity,resnet18,0.2458011896459571,0.5965979381398281,3091,3276,42,42,False
+matched,Sparseness,Sparseness,complexity,vit_b_16,0.2994632358674726,0.5926210887494319,3207,3276,42,42,False
+matched,Sufficiency,Sufficiency,faithfulness,all,-0.0073500896504593,5.288793665576399,22050,22932,42,294,False
+matched,Sufficiency,Sufficiency,faithfulness,facebook/convnextv2-nano-1k-224,0.0113443262739019,5.613796581255244,3142,3276,42,42,False
+matched,Sufficiency,Sufficiency,faithfulness,facebook/dinov2-small-imagenet1k-1-layer,0.0030029159667027,5.280260598193072,3119,3276,42,42,False
+matched,Sufficiency,Sufficiency,faithfulness,google/mobilenet_v2_1.0_224,-0.0123554546849829,5.138737363436753,3074,3276,42,42,False
+matched,Sufficiency,Sufficiency,faithfulness,microsoft/resnet-50,-0.0334796215943798,5.220248836480053,3213,3276,42,42,False
+matched,Sufficiency,Sufficiency,faithfulness,microsoft/swin-tiny-patch4-window7-224,-0.0094858789649331,5.199347456708385,3204,3276,42,42,False
+matched,Sufficiency,Sufficiency,faithfulness,resnet18,-0.0016099441714258,5.3558020882124175,3091,3276,42,42,False
+matched,Sufficiency,Sufficiency,faithfulness,vit_b_16,-0.0088669703780983,5.213362734748864,3207,3276,42,42,False
+available,AUC,AUC (Area under ROC),localization,all,,,0,22932,0,0,False
+available,AUC,AUC (Area under ROC),localization,facebook/convnextv2-nano-1k-224,,,0,3276,0,0,False
+available,AUC,AUC (Area under ROC),localization,facebook/dinov2-small-imagenet1k-1-layer,,,0,3276,0,0,False
+available,AUC,AUC (Area under ROC),localization,google/mobilenet_v2_1.0_224,,,0,3276,0,0,False
+available,AUC,AUC (Area under ROC),localization,microsoft/resnet-50,,,0,3276,0,0,False
+available,AUC,AUC (Area under ROC),localization,microsoft/swin-tiny-patch4-window7-224,,,0,3276,0,0,False
+available,AUC,AUC (Area under ROC),localization,resnet18,,,0,3276,0,0,False
+available,AUC,AUC (Area under ROC),localization,vit_b_16,,,0,3276,0,0,False
+available,AverageSensitivity,Average Sensitivity,stability,all,-0.010937347980186,749.1199783961174,22890,22932,42,294,False
+available,AverageSensitivity,Average Sensitivity,stability,facebook/convnextv2-nano-1k-224,0.0277588318571758,739.5383811730853,3276,3276,42,42,False
+available,AverageSensitivity,Average Sensitivity,stability,facebook/dinov2-small-imagenet1k-1-layer,0.0483056926829917,964.7595623582152,3276,3276,42,42,False
+available,AverageSensitivity,Average Sensitivity,stability,google/mobilenet_v2_1.0_224,-0.0717863991607774,399.2985501369501,3234,3276,42,42,False
+available,AverageSensitivity,Average Sensitivity,stability,microsoft/resnet-50,-0.0990414041074305,474.2633109091293,3276,3276,42,42,False
+available,AverageSensitivity,Average Sensitivity,stability,microsoft/swin-tiny-patch4-window7-224,0.1121556966254085,665.2492182272084,3276,3276,42,42,False
+available,AverageSensitivity,Average Sensitivity,stability,resnet18,-0.0957902281791837,264.8341617566271,3276,3276,42,42,False
+available,AverageSensitivity,Average Sensitivity,stability,vit_b_16,0.001836374420513,1735.896664211607,3276,3276,42,42,False
+available,Completeness,Completeness,axiomatic,all,-0.0120616216802119,1.722234675504857,13188,22932,42,294,False
+available,Completeness,Completeness,axiomatic,facebook/convnextv2-nano-1k-224,0.029334349612861,1.770650789451996,1890,3276,42,42,False
+available,Completeness,Completeness,axiomatic,facebook/dinov2-small-imagenet1k-1-layer,-0.0252399118377509,1.7270861841828369,1890,3276,42,42,False
+available,Completeness,Completeness,axiomatic,google/mobilenet_v2_1.0_224,-0.0165262468623813,1.7129500282275203,1848,3276,42,42,False
+available,Completeness,Completeness,axiomatic,microsoft/resnet-50,-0.0877157974300831,1.7179560221462116,1890,3276,42,42,False
+available,Completeness,Completeness,axiomatic,microsoft/swin-tiny-patch4-window7-224,0.0918875232632735,1.693632004680209,1890,3276,42,42,False
+available,Completeness,Completeness,axiomatic,resnet18,-0.0706893551071222,1.7151254555086295,1890,3276,42,42,False
+available,Completeness,Completeness,axiomatic,vit_b_16,-0.0054819134002807,1.7182422443365954,1890,3276,42,42,False
+available,Complexity,Complexity,complexity,all,0.3873225283235817,0.3969626065150943,22890,22932,42,294,False
+available,Complexity,Complexity,complexity,facebook/convnextv2-nano-1k-224,0.3686485583244286,0.4056769899578912,3276,3276,42,42,False
+available,Complexity,Complexity,complexity,facebook/dinov2-small-imagenet1k-1-layer,0.4275433836538277,0.4005634009633008,3276,3276,42,42,False
+available,Complexity,Complexity,complexity,google/mobilenet_v2_1.0_224,0.3386138128720876,0.39083321845747,3234,3276,42,42,False
+available,Complexity,Complexity,complexity,microsoft/resnet-50,0.3105219230549362,0.3965699336323092,3276,3276,42,42,False
+available,Complexity,Complexity,complexity,microsoft/swin-tiny-patch4-window7-224,0.4569704218683811,0.3945287226953314,3276,3276,42,42,False
+available,Complexity,Complexity,complexity,resnet18,0.3598087146946691,0.3968865742460457,3276,3276,42,42,False
+available,Complexity,Complexity,complexity,vit_b_16,0.4491508837967421,0.3936794056533113,3276,3276,42,42,False
+available,Consistency,Consistency,stability,all,0.1296492481019695,54.383021921199685,22890,22932,42,294,False
+available,Consistency,Consistency,stability,facebook/convnextv2-nano-1k-224,0.2121082973075999,56.15965053470047,3276,3276,42,42,False
+available,Consistency,Consistency,stability,facebook/dinov2-small-imagenet1k-1-layer,0.1144148421012269,63.4274868020366,3276,3276,42,42,False
+available,Consistency,Consistency,stability,google/mobilenet_v2_1.0_224,0.0692116789392194,44.702045663944354,3234,3276,42,42,False
+available,Consistency,Consistency,stability,microsoft/resnet-50,0.0604058319587685,46.95262674636199,3276,3276,42,42,False
+available,Consistency,Consistency,stability,microsoft/swin-tiny-patch4-window7-224,0.2501564964296983,76.1322447999659,3276,3276,42,42,False
+available,Consistency,Consistency,stability,resnet18,0.0563008243539628,25.77421233743523,3276,3276,42,42,False
+available,Consistency,Consistency,stability,vit_b_16,0.1449467656233106,67.53288656395327,3276,3276,42,42,False
+available,Continuity,Continuity,stability,all,-0.0127710434437334,7.332680136218018,22890,22932,42,294,False
+available,Continuity,Continuity,stability,facebook/convnextv2-nano-1k-224,0.0184224560766268,7.52800464601617,3276,3276,42,42,False
+available,Continuity,Continuity,stability,facebook/dinov2-small-imagenet1k-1-layer,0.0475529696107377,7.4004607844908605,3276,3276,42,42,False
+available,Continuity,Continuity,stability,google/mobilenet_v2_1.0_224,-0.0735640898288814,7.213447958529793,3234,3276,42,42,False
+available,Continuity,Continuity,stability,microsoft/resnet-50,-0.0971206206459908,7.323372537419765,3276,3276,42,42,False
+available,Continuity,Continuity,stability,microsoft/swin-tiny-patch4-window7-224,0.1052626784753646,7.320402785953631,3276,3276,42,42,False
+available,Continuity,Continuity,stability,resnet18,-0.0944700810727221,7.141612428235404,3276,3276,42,42,False
+available,Continuity,Continuity,stability,vit_b_16,0.0045193832787313,7.401459812880502,3276,3276,42,42,False
+available,EffectiveComplexity,Effective Complexity,complexity,all,0.2968601264477459,0.1229981956813077,22109,22932,42,294,False
+available,EffectiveComplexity,Effective Complexity,complexity,facebook/convnextv2-nano-1k-224,0.3042730730730931,0.1253239549776204,3146,3276,42,42,False
+available,EffectiveComplexity,Effective Complexity,complexity,facebook/dinov2-small-imagenet1k-1-layer,0.2757631814461431,0.1233370815499606,3121,3276,42,42,False
+available,EffectiveComplexity,Effective Complexity,complexity,google/mobilenet_v2_1.0_224,0.3063007652420489,0.121515277872853,3075,3276,42,42,False
+available,EffectiveComplexity,Effective Complexity,complexity,microsoft/resnet-50,0.2609476953715623,0.1228189268320639,3217,3276,42,42,False
+available,EffectiveComplexity,Effective Complexity,complexity,microsoft/swin-tiny-patch4-window7-224,0.2668769736365083,0.1223618442467802,3247,3276,42,42,False
+available,EffectiveComplexity,Effective Complexity,complexity,resnet18,0.3173339724033986,0.1229671699590713,3094,3276,42,42,False
+available,EffectiveComplexity,Effective Complexity,complexity,vit_b_16,0.3465252239614669,0.1226631143308048,3209,3276,42,42,False
+available,FeatureAgreement,Feature Agreement,faithfulness,all,0.1238113457342481,0.8133069679848376,19194,22932,42,294,False
+available,FeatureAgreement,Feature Agreement,faithfulness,facebook/convnextv2-nano-1k-224,0.1144604276106105,0.8362995027802259,2730,3276,42,42,False
+available,FeatureAgreement,Feature Agreement,faithfulness,facebook/dinov2-small-imagenet1k-1-layer,0.2052482838557143,0.8167604842664,2730,3276,42,42,False
+available,FeatureAgreement,Feature Agreement,faithfulness,google/mobilenet_v2_1.0_224,0.0592774578581541,0.8008573871853711,2730,3276,42,42,False
+available,FeatureAgreement,Feature Agreement,faithfulness,microsoft/resnet-50,0.1682533017624868,0.8117283582439427,2772,3276,42,42,False
+available,FeatureAgreement,Feature Agreement,faithfulness,microsoft/swin-tiny-patch4-window7-224,0.1218373082919379,0.8049137261354018,2730,3276,42,42,False
+available,FeatureAgreement,Feature Agreement,faithfulness,resnet18,0.1128972519537672,0.8128210361083388,2772,3276,42,42,False
+available,FeatureAgreement,Feature Agreement,faithfulness,vit_b_16,0.0847053888070661,0.809768281174183,2730,3276,42,42,False
+available,Focus,Focus,localization,all,,,0,22932,0,0,False
+available,Focus,Focus,localization,facebook/convnextv2-nano-1k-224,,,0,3276,0,0,False
+available,Focus,Focus,localization,facebook/dinov2-small-imagenet1k-1-layer,,,0,3276,0,0,False
+available,Focus,Focus,localization,google/mobilenet_v2_1.0_224,,,0,3276,0,0,False
+available,Focus,Focus,localization,microsoft/resnet-50,,,0,3276,0,0,False
+available,Focus,Focus,localization,microsoft/swin-tiny-patch4-window7-224,,,0,3276,0,0,False
+available,Focus,Focus,localization,resnet18,,,0,3276,0,0,False
+available,Focus,Focus,localization,vit_b_16,,,0,3276,0,0,False
+available,IROF,IROF,faithfulness,all,0.150519870759119,76.78310988480031,22722,22932,42,294,False
+available,IROF,IROF,faithfulness,facebook/convnextv2-nano-1k-224,0.1161668935638775,87.31742817313841,3234,3276,42,42,False
+available,IROF,IROF,faithfulness,facebook/dinov2-small-imagenet1k-1-layer,0.1899949950604211,80.23770296755805,3234,3276,42,42,False
+available,IROF,IROF,faithfulness,google/mobilenet_v2_1.0_224,0.126551812500734,63.63874687497157,3234,3276,42,42,False
+available,IROF,IROF,faithfulness,microsoft/resnet-50,0.1802684512363193,68.8479278824993,3276,3276,42,42,False
+available,IROF,IROF,faithfulness,microsoft/swin-tiny-patch4-window7-224,0.1372377803560187,88.21474316304722,3234,3276,42,42,False
+available,IROF,IROF,faithfulness,resnet18,0.1440274268416237,50.98404696821928,3276,3276,42,42,False
+available,IROF,IROF,faithfulness,vit_b_16,0.1593917357548386,98.24117316416832,3234,3276,42,42,False
+available,Infidelity,Infidelity,faithfulness,all,-0.0302410064554922,44.1665773466447,15792,22932,42,294,False
+available,Infidelity,Infidelity,faithfulness,facebook/convnextv2-nano-1k-224,-0.0182757547463429,52.37905572268511,2268,3276,42,42,False
+available,Infidelity,Infidelity,faithfulness,facebook/dinov2-small-imagenet1k-1-layer,0.0392424059570918,48.11541486715863,2268,3276,42,42,False
+available,Infidelity,Infidelity,faithfulness,google/mobilenet_v2_1.0_224,-0.0155627965471903,32.9721292836148,2184,3276,42,42,False
+available,Infidelity,Infidelity,faithfulness,microsoft/resnet-50,-0.1012938508736828,36.7475495129571,2268,3276,42,42,False
+available,Infidelity,Infidelity,faithfulness,microsoft/swin-tiny-patch4-window7-224,0.011454444211547,56.30075934546707,2268,3276,42,42,False
+available,Infidelity,Infidelity,faithfulness,resnet18,-0.1080355528454768,20.55281964804646,2268,3276,42,42,False
+available,Infidelity,Infidelity,faithfulness,vit_b_16,-0.0192159403443917,62.09831304658368,2268,3276,42,42,False
+available,InputInvariance,Input Invariance,axiomatic,all,0.0050240230990222,164.60337065850646,12304,22932,42,294,False
+available,InputInvariance,Input Invariance,axiomatic,facebook/convnextv2-nano-1k-224,-0.0421864827024413,164.34213055231268,1379,3276,42,42,False
+available,InputInvariance,Input Invariance,axiomatic,facebook/dinov2-small-imagenet1k-1-layer,0.0280874020217092,202.20934458608292,1386,3276,42,42,False
+available,InputInvariance,Input Invariance,axiomatic,google/mobilenet_v2_1.0_224,0.039625676963858,94.11475475664136,2394,3276,42,42,False
+available,InputInvariance,Input Invariance,axiomatic,microsoft/resnet-50,-0.0054756963374436,105.93729301710368,2366,3276,42,42,False
+available,InputInvariance,Input Invariance,axiomatic,microsoft/swin-tiny-patch4-window7-224,-0.0048806592809519,153.32349372859775,1383,3276,42,42,False
+available,InputInvariance,Input Invariance,axiomatic,resnet18,0.0255297994609921,68.28771606126482,2100,3276,42,42,False
+available,InputInvariance,Input Invariance,axiomatic,vit_b_16,-0.0055318784325667,364.008861907542,1296,3276,42,42,False
+available,LocalLipschitzEstimate,Local Lipschitz Estimate,stability,all,-0.0127927488547964,8.809361860846966,22890,22932,42,294,False
+available,LocalLipschitzEstimate,Local Lipschitz Estimate,stability,facebook/convnextv2-nano-1k-224,0.0184199485322761,9.107958563175938,3276,3276,42,42,False
+available,LocalLipschitzEstimate,Local Lipschitz Estimate,stability,facebook/dinov2-small-imagenet1k-1-layer,0.0474816416573607,8.890224718441036,3276,3276,42,42,False
+available,LocalLipschitzEstimate,Local Lipschitz Estimate,stability,google/mobilenet_v2_1.0_224,-0.0736814800131555,8.606045292494471,3234,3276,42,42,False
+available,LocalLipschitzEstimate,Local Lipschitz Estimate,stability,microsoft/resnet-50,-0.0971922835068093,8.766860517832153,3276,3276,42,42,False
+available,LocalLipschitzEstimate,Local Lipschitz Estimate,stability,microsoft/swin-tiny-patch4-window7-224,0.1052856054652868,8.687643967073406,3276,3276,42,42,False
+available,LocalLipschitzEstimate,Local Lipschitz Estimate,stability,resnet18,-0.094473511016128,8.701193315877797,3276,3276,42,42,False
+available,LocalLipschitzEstimate,Local Lipschitz Estimate,stability,vit_b_16,0.004610836897594,8.905606651033962,3276,3276,42,42,False
+available,MaxSensitivity,Max Sensitivity,stability,all,0.0821426138243864,748.356066151679,22890,22932,42,294,False
+available,MaxSensitivity,Max Sensitivity,stability,facebook/convnextv2-nano-1k-224,0.111792758682224,732.0876834453616,3276,3276,42,42,False
+available,MaxSensitivity,Max Sensitivity,stability,facebook/dinov2-small-imagenet1k-1-layer,0.1262901704008686,966.508232681992,3276,3276,42,42,False
+available,MaxSensitivity,Max Sensitivity,stability,google/mobilenet_v2_1.0_224,0.0498173427139635,399.0519605540634,3234,3276,42,42,False
+available,MaxSensitivity,Max Sensitivity,stability,microsoft/resnet-50,0.0228856964031033,476.3252282985591,3276,3276,42,42,False
+available,MaxSensitivity,Max Sensitivity,stability,microsoft/swin-tiny-patch4-window7-224,0.1036751353197989,664.1351021128345,3276,3276,42,42,False
+available,MaxSensitivity,Max Sensitivity,stability,resnet18,0.0817914545099582,264.6819070603522,3276,3276,42,42,False
+available,MaxSensitivity,Max Sensitivity,stability,vit_b_16,0.0787457387407889,1735.7023489085902,3276,3276,42,42,False
+available,MonotonicityNguyen,Monotonicity (Nguyen),faithfulness,all,0.0710122507953198,112.44053081630122,22803,22932,42,294,False
+available,MonotonicityNguyen,Monotonicity (Nguyen),faithfulness,facebook/convnextv2-nano-1k-224,0.026750633132136,134.94972161763548,3241,3276,42,42,False
+available,MonotonicityNguyen,Monotonicity (Nguyen),faithfulness,facebook/dinov2-small-imagenet1k-1-layer,0.0829610977976459,120.73702891189711,3271,3276,42,42,False
+available,MonotonicityNguyen,Monotonicity (Nguyen),faithfulness,google/mobilenet_v2_1.0_224,0.0809156290580878,82.90655466409112,3234,3276,42,42,False
+available,MonotonicityNguyen,Monotonicity (Nguyen),faithfulness,microsoft/resnet-50,0.1158849084928035,94.601281232744,3276,3276,42,42,False
+available,MonotonicityNguyen,Monotonicity (Nguyen),faithfulness,microsoft/swin-tiny-patch4-window7-224,0.0571518859480156,138.34471159537796,3255,3276,42,42,False
+available,MonotonicityNguyen,Monotonicity (Nguyen),faithfulness,resnet18,0.063175109796071,54.17862861248145,3276,3276,42,42,False
+available,MonotonicityNguyen,Monotonicity (Nguyen),faithfulness,vit_b_16,0.0702464913424787,161.36578907988138,3250,3276,42,42,False
+available,PairwiseRankAgreement,Pairwise Rank Agreement,faithfulness,all,0.1571399057559188,0.9795061537929004,19236,22932,42,294,False
+available,PairwiseRankAgreement,Pairwise Rank Agreement,faithfulness,facebook/convnextv2-nano-1k-224,0.1534142629345917,1.0053657102755769,2730,3276,42,42,False
+available,PairwiseRankAgreement,Pairwise Rank Agreement,faithfulness,facebook/dinov2-small-imagenet1k-1-layer,0.1986556229458733,0.9835980945169348,2772,3276,42,42,False
+available,PairwiseRankAgreement,Pairwise Rank Agreement,faithfulness,google/mobilenet_v2_1.0_224,0.1062710299525418,0.9580476103552517,2730,3276,42,42,False
+available,PairwiseRankAgreement,Pairwise Rank Agreement,faithfulness,microsoft/resnet-50,0.2054220668311425,0.9803872525549554,2772,3276,42,42,False
+available,PairwiseRankAgreement,Pairwise Rank Agreement,faithfulness,microsoft/swin-tiny-patch4-window7-224,0.1377194821152297,0.9653802276263896,2730,3276,42,42,False
+available,PairwiseRankAgreement,Pairwise Rank Agreement,faithfulness,resnet18,0.1852800912863189,0.9823913173320684,2772,3276,42,42,False
+available,PairwiseRankAgreement,Pairwise Rank Agreement,faithfulness,vit_b_16,0.1132167842257334,0.981372863889126,2730,3276,42,42,False
+available,PointingGame,Pointing Game,localization,all,,,0,22932,0,0,False
+available,PointingGame,Pointing Game,localization,facebook/convnextv2-nano-1k-224,,,0,3276,0,0,False
+available,PointingGame,Pointing Game,localization,facebook/dinov2-small-imagenet1k-1-layer,,,0,3276,0,0,False
+available,PointingGame,Pointing Game,localization,google/mobilenet_v2_1.0_224,,,0,3276,0,0,False
+available,PointingGame,Pointing Game,localization,microsoft/resnet-50,,,0,3276,0,0,False
+available,PointingGame,Pointing Game,localization,microsoft/swin-tiny-patch4-window7-224,,,0,3276,0,0,False
+available,PointingGame,Pointing Game,localization,resnet18,,,0,3276,0,0,False
+available,PointingGame,Pointing Game,localization,vit_b_16,,,0,3276,0,0,False
+available,RankAgreement,Rank Agreement,faithfulness,all,0.0236745373963503,0.5829372561244965,19194,22932,42,294,False
+available,RankAgreement,Rank Agreement,faithfulness,facebook/convnextv2-nano-1k-224,0.0245219725654061,0.5873356193589617,2730,3276,42,42,False
+available,RankAgreement,Rank Agreement,faithfulness,facebook/dinov2-small-imagenet1k-1-layer,0.0586588878642462,0.5828312009908012,2730,3276,42,42,False
+available,RankAgreement,Rank Agreement,faithfulness,google/mobilenet_v2_1.0_224,0.0490148724919028,0.5782060432818243,2730,3276,42,42,False
+available,RankAgreement,Rank Agreement,faithfulness,microsoft/resnet-50,0.0039092448106957,0.5804996141125722,2772,3276,42,42,False
+available,RankAgreement,Rank Agreement,faithfulness,microsoft/swin-tiny-patch4-window7-224,-0.0611524126117763,0.5882152441279105,2730,3276,42,42,False
+available,RankAgreement,Rank Agreement,faithfulness,resnet18,0.0813186527794273,0.5785651533508307,2772,3276,42,42,False
+available,RankAgreement,Rank Agreement,faithfulness,vit_b_16,0.0094505438745503,0.5849079176485754,2730,3276,42,42,False
+available,RankCorrelation,Rank Correlation,faithfulness,all,0.1599562682028999,0.8237020351905412,19236,22932,42,294,False
+available,RankCorrelation,Rank Correlation,faithfulness,facebook/convnextv2-nano-1k-224,0.1577685518280567,0.8333612518467619,2730,3276,42,42,False
+available,RankCorrelation,Rank Correlation,faithfulness,facebook/dinov2-small-imagenet1k-1-layer,0.1969909424239183,0.8258215548344633,2772,3276,42,42,False
+available,RankCorrelation,Rank Correlation,faithfulness,google/mobilenet_v2_1.0_224,0.1117810117276043,0.8164171746081521,2730,3276,42,42,False
+available,RankCorrelation,Rank Correlation,faithfulness,microsoft/resnet-50,0.2093393602382169,0.8235080283351548,2772,3276,42,42,False
+available,RankCorrelation,Rank Correlation,faithfulness,microsoft/swin-tiny-patch4-window7-224,0.1375089763990517,0.8219605169109614,2730,3276,42,42,False
+available,RankCorrelation,Rank Correlation,faithfulness,resnet18,0.1914663292230119,0.8189092669895389,2772,3276,42,42,False
+available,RankCorrelation,Rank Correlation,faithfulness,vit_b_16,0.1148387055804397,0.8259364528087558,2730,3276,42,42,False
+available,RegionPerturbation,Region Perturbation,faithfulness,all,0.0921815975209704,28.128443117398817,22722,22932,42,294,False
+available,RegionPerturbation,Region Perturbation,faithfulness,facebook/convnextv2-nano-1k-224,0.041034518053594,33.12998768619651,3234,3276,42,42,False
+available,RegionPerturbation,Region Perturbation,faithfulness,facebook/dinov2-small-imagenet1k-1-layer,0.159778588530399,31.39785886160809,3234,3276,42,42,False
+available,RegionPerturbation,Region Perturbation,faithfulness,google/mobilenet_v2_1.0_224,0.0459774775838736,21.285615011213142,3234,3276,42,42,False
+available,RegionPerturbation,Region Perturbation,faithfulness,microsoft/resnet-50,0.2075629750809449,23.23346977391551,3276,3276,42,42,False
+available,RegionPerturbation,Region Perturbation,faithfulness,microsoft/swin-tiny-patch4-window7-224,0.0308541204340153,36.403278775813874,3234,3276,42,42,False
+available,RegionPerturbation,Region Perturbation,faithfulness,resnet18,0.0691200416950469,13.415547913818449,3276,3276,42,42,False
+available,RegionPerturbation,Region Perturbation,faithfulness,vit_b_16,0.0909434612689189,38.03334379922613,3234,3276,42,42,False
+available,RelativeInputStability,Relative Input Stability,stability,all,-0.1289254043086931,17.693929208309985,22890,22932,42,294,False
+available,RelativeInputStability,Relative Input Stability,stability,facebook/convnextv2-nano-1k-224,-0.115468386807456,18.270387167408167,3276,3276,42,42,False
+available,RelativeInputStability,Relative Input Stability,stability,facebook/dinov2-small-imagenet1k-1-layer,-0.1153014635439585,17.758119538635537,3276,3276,42,42,False
+available,RelativeInputStability,Relative Input Stability,stability,google/mobilenet_v2_1.0_224,-0.1029592096578891,17.325214896766127,3234,3276,42,42,False
+available,RelativeInputStability,Relative Input Stability,stability,microsoft/resnet-50,-0.1581812798379425,17.635670744430666,3276,3276,42,42,False
+available,RelativeInputStability,Relative Input Stability,stability,microsoft/swin-tiny-patch4-window7-224,-0.1212800217485699,17.554868747174083,3276,3276,42,42,False
+available,RelativeInputStability,Relative Input Stability,stability,resnet18,-0.1292174891934795,17.581772569496362,3276,3276,42,42,False
+available,RelativeInputStability,Relative Input Stability,stability,vit_b_16,-0.1600699793715566,17.731470794258946,3276,3276,42,42,False
+available,RelativeOutputStability,Relative Output Stability,stability,all,0.0784381754093384,12.527650149697456,22890,22932,42,294,False
+available,RelativeOutputStability,Relative Output Stability,stability,facebook/convnextv2-nano-1k-224,0.1070458334285067,12.708481925144984,3276,3276,42,42,False
+available,RelativeOutputStability,Relative Output Stability,stability,facebook/dinov2-small-imagenet1k-1-layer,0.0718330411948395,12.573792571992136,3276,3276,42,42,False
+available,RelativeOutputStability,Relative Output Stability,stability,google/mobilenet_v2_1.0_224,0.0792765937543848,12.402077674308098,3234,3276,42,42,False
+available,RelativeOutputStability,Relative Output Stability,stability,microsoft/resnet-50,0.0174054969973337,12.546249875567456,3276,3276,42,42,False
+available,RelativeOutputStability,Relative Output Stability,stability,microsoft/swin-tiny-patch4-window7-224,0.0908759856787428,12.383470906132803,3276,3276,42,42,False
+available,RelativeOutputStability,Relative Output Stability,stability,resnet18,0.0862300378026668,12.536872961027822,3276,3276,42,42,False
+available,RelativeOutputStability,Relative Output Stability,stability,vit_b_16,0.0964002390088946,12.5426051337089,3276,3276,42,42,False
+available,RelativeRepresentationStability,Relative Representation Stability,stability,all,0.1736507082870149,65.67965639184806,22890,22932,42,294,False
+available,RelativeRepresentationStability,Relative Representation Stability,stability,facebook/convnextv2-nano-1k-224,0.2096029320464839,69.45473117270852,3276,3276,42,42,False
+available,RelativeRepresentationStability,Relative Representation Stability,stability,facebook/dinov2-small-imagenet1k-1-layer,0.1410486441478625,76.03641067173761,3276,3276,42,42,False
+available,RelativeRepresentationStability,Relative Representation Stability,stability,google/mobilenet_v2_1.0_224,0.2237077985182941,55.64073813710111,3234,3276,42,42,False
+available,RelativeRepresentationStability,Relative Representation Stability,stability,microsoft/resnet-50,0.1878234377349426,54.75047713250648,3276,3276,42,42,False
+available,RelativeRepresentationStability,Relative Representation Stability,stability,microsoft/swin-tiny-patch4-window7-224,0.1111459968602825,93.0036569628747,3276,3276,42,42,False
+available,RelativeRepresentationStability,Relative Representation Stability,stability,resnet18,0.199654367241402,30.58580059108403,3276,3276,42,42,False
+available,RelativeRepresentationStability,Relative Representation Stability,stability,vit_b_16,0.1425717814598366,80.28578007492393,3276,3276,42,42,False
+available,RelevanceMassAccuracy,Relevance Mass Accuracy,localization,all,,,0,22932,0,0,False
+available,RelevanceMassAccuracy,Relevance Mass Accuracy,localization,facebook/convnextv2-nano-1k-224,,,0,3276,0,0,False
+available,RelevanceMassAccuracy,Relevance Mass Accuracy,localization,facebook/dinov2-small-imagenet1k-1-layer,,,0,3276,0,0,False
+available,RelevanceMassAccuracy,Relevance Mass Accuracy,localization,google/mobilenet_v2_1.0_224,,,0,3276,0,0,False
+available,RelevanceMassAccuracy,Relevance Mass Accuracy,localization,microsoft/resnet-50,,,0,3276,0,0,False
+available,RelevanceMassAccuracy,Relevance Mass Accuracy,localization,microsoft/swin-tiny-patch4-window7-224,,,0,3276,0,0,False
+available,RelevanceMassAccuracy,Relevance Mass Accuracy,localization,resnet18,,,0,3276,0,0,False
+available,RelevanceMassAccuracy,Relevance Mass Accuracy,localization,vit_b_16,,,0,3276,0,0,False
+available,RelevanceRankAccuracy,Relevance Rank Accuracy,localization,all,,,0,22932,0,0,False
+available,RelevanceRankAccuracy,Relevance Rank Accuracy,localization,facebook/convnextv2-nano-1k-224,,,0,3276,0,0,False
+available,RelevanceRankAccuracy,Relevance Rank Accuracy,localization,facebook/dinov2-small-imagenet1k-1-layer,,,0,3276,0,0,False
+available,RelevanceRankAccuracy,Relevance Rank Accuracy,localization,google/mobilenet_v2_1.0_224,,,0,3276,0,0,False
+available,RelevanceRankAccuracy,Relevance Rank Accuracy,localization,microsoft/resnet-50,,,0,3276,0,0,False
+available,RelevanceRankAccuracy,Relevance Rank Accuracy,localization,microsoft/swin-tiny-patch4-window7-224,,,0,3276,0,0,False
+available,RelevanceRankAccuracy,Relevance Rank Accuracy,localization,resnet18,,,0,3276,0,0,False
+available,RelevanceRankAccuracy,Relevance Rank Accuracy,localization,vit_b_16,,,0,3276,0,0,False
+available,Sensitivity,Sensitivity,stability,all,0.0854720061004964,7.036633912760986,22890,22932,42,294,False
+available,Sensitivity,Sensitivity,stability,facebook/convnextv2-nano-1k-224,0.0736895204603752,7.190565179287947,3276,3276,42,42,False
+available,Sensitivity,Sensitivity,stability,facebook/dinov2-small-imagenet1k-1-layer,0.1123222808205227,7.089689881901069,3276,3276,42,42,False
+available,Sensitivity,Sensitivity,stability,google/mobilenet_v2_1.0_224,0.0524722990256142,6.954899508882202,3234,3276,42,42,False
+available,Sensitivity,Sensitivity,stability,microsoft/resnet-50,0.0375133789779648,7.017654034371391,3276,3276,42,42,False
+available,Sensitivity,Sensitivity,stability,microsoft/swin-tiny-patch4-window7-224,0.1507888616147277,6.990403140715442,3276,3276,42,42,False
+available,Sensitivity,Sensitivity,stability,resnet18,0.0911539414300518,6.969647152851445,3276,3276,42,42,False
+available,Sensitivity,Sensitivity,stability,vit_b_16,0.0803637603742185,7.043578491317408,3276,3276,42,42,False
+available,SignRankAgreement,Sign Rank Agreement,faithfulness,all,0.0880975073184592,0.8126725792161827,15960,22932,42,294,False
+available,SignRankAgreement,Sign Rank Agreement,faithfulness,facebook/convnextv2-nano-1k-224,0.0971161730153252,0.834861894951528,2268,3276,42,42,False
+available,SignRankAgreement,Sign Rank Agreement,faithfulness,facebook/dinov2-small-imagenet1k-1-layer,0.1649285679507871,0.8157045136496809,2268,3276,42,42,False
+available,SignRankAgreement,Sign Rank Agreement,faithfulness,google/mobilenet_v2_1.0_224,0.0520575455983499,0.8017917997927535,2268,3276,42,42,False
+available,SignRankAgreement,Sign Rank Agreement,faithfulness,microsoft/resnet-50,0.105122886574268,0.8124172438320103,2310,3276,42,42,False
+available,SignRankAgreement,Sign Rank Agreement,faithfulness,microsoft/swin-tiny-patch4-window7-224,0.0643016003907897,0.8027808332869805,2268,3276,42,42,False
+available,SignRankAgreement,Sign Rank Agreement,faithfulness,resnet18,0.0957716333271457,0.8116429434277885,2310,3276,42,42,False
+available,SignRankAgreement,Sign Rank Agreement,faithfulness,vit_b_16,0.0373841443725485,0.8095088255725378,2268,3276,42,42,False
+available,SignedRankAgreement,Signed Rank Agreement,faithfulness,all,0.0188959830001899,0.5660712536273577,15960,22932,42,294,False
+available,SignedRankAgreement,Signed Rank Agreement,faithfulness,facebook/convnextv2-nano-1k-224,0.0382021363423382,0.5708739927172655,2268,3276,42,42,False
+available,SignedRankAgreement,Signed Rank Agreement,faithfulness,facebook/dinov2-small-imagenet1k-1-layer,0.0521636612649163,0.5675574874556147,2268,3276,42,42,False
+available,SignedRankAgreement,Signed Rank Agreement,faithfulness,google/mobilenet_v2_1.0_224,0.049068178779408,0.5642437009382941,2268,3276,42,42,False
+available,SignedRankAgreement,Signed Rank Agreement,faithfulness,microsoft/resnet-50,-0.0130790598257255,0.5661580968874975,2310,3276,42,42,False
+available,SignedRankAgreement,Signed Rank Agreement,faithfulness,microsoft/swin-tiny-patch4-window7-224,-0.0732911461734683,0.5632217077923778,2268,3276,42,42,False
+available,SignedRankAgreement,Signed Rank Agreement,faithfulness,resnet18,0.0840080343441551,0.5619096151679103,2310,3276,42,42,False
+available,SignedRankAgreement,Signed Rank Agreement,faithfulness,vit_b_16,-0.0047999237302943,0.5685341744325435,2268,3276,42,42,False
+available,Sparseness,Sparseness,complexity,all,0.2779407400927846,0.597655472338178,22890,22932,42,294,False
+available,Sparseness,Sparseness,complexity,facebook/convnextv2-nano-1k-224,0.244309709231678,0.6078831420680726,3276,3276,42,42,False
+available,Sparseness,Sparseness,complexity,facebook/dinov2-small-imagenet1k-1-layer,0.3435169525685732,0.5980051901620895,3276,3276,42,42,False
+available,Sparseness,Sparseness,complexity,google/mobilenet_v2_1.0_224,0.2430550550461372,0.5907483677748553,3234,3276,42,42,False
+available,Sparseness,Sparseness,complexity,microsoft/resnet-50,0.220143031571603,0.5975937011065924,3276,3276,42,42,False
+available,Sparseness,Sparseness,complexity,microsoft/swin-tiny-patch4-window7-224,0.3224386604458633,0.5950274455545709,3276,3276,42,42,False
+available,Sparseness,Sparseness,complexity,resnet18,0.2654303039897278,0.6000379366817389,3276,3276,42,42,False
+available,Sparseness,Sparseness,complexity,vit_b_16,0.3066914677959096,0.5942925230193264,3276,3276,42,42,False
+available,Sufficiency,Sufficiency,faithfulness,all,-0.0072004283569264,5.291096326219636,22720,22932,42,294,False
+available,Sufficiency,Sufficiency,faithfulness,facebook/convnextv2-nano-1k-224,0.0164024969038641,5.610008375759695,3234,3276,42,42,False
+available,Sufficiency,Sufficiency,faithfulness,facebook/dinov2-small-imagenet1k-1-layer,-0.0280437966643105,5.279303023056041,3234,3276,42,42,False
+available,Sufficiency,Sufficiency,faithfulness,google/mobilenet_v2_1.0_224,-0.0087009670224747,5.135608372606995,3234,3276,42,42,False
+available,Sufficiency,Sufficiency,faithfulness,microsoft/resnet-50,-0.0399707872984094,5.229854294165907,3276,3276,42,42,False
+available,Sufficiency,Sufficiency,faithfulness,microsoft/swin-tiny-patch4-window7-224,0.0165956670774403,5.203785210918741,3234,3276,42,42,False
+available,Sufficiency,Sufficiency,faithfulness,resnet18,-0.0045968172461654,5.370957093606175,3274,3276,42,42,False
+available,Sufficiency,Sufficiency,faithfulness,vit_b_16,-0.0020887942484294,5.208157913423899,3234,3276,42,42,False
+available,TopKIntersection,Top-K Intersection,localization,all,,,0,22932,0,0,False
+available,TopKIntersection,Top-K Intersection,localization,facebook/convnextv2-nano-1k-224,,,0,3276,0,0,False
+available,TopKIntersection,Top-K Intersection,localization,facebook/dinov2-small-imagenet1k-1-layer,,,0,3276,0,0,False
+available,TopKIntersection,Top-K Intersection,localization,google/mobilenet_v2_1.0_224,,,0,3276,0,0,False
+available,TopKIntersection,Top-K Intersection,localization,microsoft/resnet-50,,,0,3276,0,0,False
+available,TopKIntersection,Top-K Intersection,localization,microsoft/swin-tiny-patch4-window7-224,,,0,3276,0,0,False
+available,TopKIntersection,Top-K Intersection,localization,resnet18,,,0,3276,0,0,False
+available,TopKIntersection,Top-K Intersection,localization,vit_b_16,,,0,3276,0,0,False
+localization_min8,AUC,AUC (Area under ROC),localization,all,0.1986055704826483,7.825597213083247,22890,22932,42,294,False
+localization_min8,AUC,AUC (Area under ROC),localization,facebook/convnextv2-nano-1k-224,0.1980240842993937,7.844031345028322,3276,3276,42,42,False
+localization_min8,AUC,AUC (Area under ROC),localization,facebook/dinov2-small-imagenet1k-1-layer,0.1888132893668901,8.000221110394714,3276,3276,42,42,False
+localization_min8,AUC,AUC (Area under ROC),localization,google/mobilenet_v2_1.0_224,0.2111493948228642,7.723619929375344,3234,3276,42,42,False
+localization_min8,AUC,AUC (Area under ROC),localization,microsoft/resnet-50,0.1894503611152305,7.761515940757487,3276,3276,42,42,False
+localization_min8,AUC,AUC (Area under ROC),localization,microsoft/swin-tiny-patch4-window7-224,0.2130974493865289,7.738307517305228,3276,3276,42,42,False
+localization_min8,AUC,AUC (Area under ROC),localization,resnet18,0.1799570539049766,7.807664066380738,3276,3276,42,42,False
+localization_min8,AUC,AUC (Area under ROC),localization,vit_b_16,0.2097473604826546,7.903820582340892,3276,3276,42,42,False
+localization_min8,PointingGame,Pointing Game,localization,all,0.1092772891613091,0.2084486005722884,22101,22932,42,294,False
+localization_min8,PointingGame,Pointing Game,localization,facebook/convnextv2-nano-1k-224,0.2022819880272021,0.208977235996939,3203,3276,42,42,False
+localization_min8,PointingGame,Pointing Game,localization,facebook/dinov2-small-imagenet1k-1-layer,0.1148722745384669,0.2128257703367417,3229,3276,42,42,False
+localization_min8,PointingGame,Pointing Game,localization,google/mobilenet_v2_1.0_224,0.0114617199445924,0.2040646811277983,2760,3276,42,42,False
+localization_min8,PointingGame,Pointing Game,localization,microsoft/resnet-50,0.1630621046749011,0.2086854848066015,3215,3276,42,42,False
+localization_min8,PointingGame,Pointing Game,localization,microsoft/swin-tiny-patch4-window7-224,0.0974264039696904,0.2062432222075525,3227,3276,42,42,False
+localization_min8,PointingGame,Pointing Game,localization,resnet18,0.1228164997720904,0.2089007212148717,3234,3276,42,42,False
+localization_min8,PointingGame,Pointing Game,localization,vit_b_16,0.0530200332022201,0.2094430883155144,3233,3276,42,42,False
+localization_min8,RelevanceMassAccuracy,Relevance Mass Accuracy,localization,all,0.2527569208208496,0.325248809252911,22890,22932,42,294,False
+localization_min8,RelevanceMassAccuracy,Relevance Mass Accuracy,localization,facebook/convnextv2-nano-1k-224,0.3251926644783787,0.3294906113366814,3276,3276,42,42,False
+localization_min8,RelevanceMassAccuracy,Relevance Mass Accuracy,localization,facebook/dinov2-small-imagenet1k-1-layer,0.2079569697701566,0.327991667250839,3276,3276,42,42,False
+localization_min8,RelevanceMassAccuracy,Relevance Mass Accuracy,localization,google/mobilenet_v2_1.0_224,0.2635605890707931,0.3246017625713059,3234,3276,42,42,False
+localization_min8,RelevanceMassAccuracy,Relevance Mass Accuracy,localization,microsoft/resnet-50,0.2018994136115985,0.3244252575879377,3276,3276,42,42,False
+localization_min8,RelevanceMassAccuracy,Relevance Mass Accuracy,localization,microsoft/swin-tiny-patch4-window7-224,0.2978337702602408,0.3210202536821293,3276,3276,42,42,False
+localization_min8,RelevanceMassAccuracy,Relevance Mass Accuracy,localization,resnet18,0.2314806682938551,0.3251110472071771,3276,3276,42,42,False
+localization_min8,RelevanceMassAccuracy,Relevance Mass Accuracy,localization,vit_b_16,0.2413743702609249,0.3241010651343065,3276,3276,42,42,False
+localization_min8,RelevanceRankAccuracy,Relevance Rank Accuracy,localization,all,0.1958588692224869,9.648985215290711,22722,22932,42,294,False
+localization_min8,RelevanceRankAccuracy,Relevance Rank Accuracy,localization,facebook/convnextv2-nano-1k-224,0.2052634278233625,10.59250725925232,3234,3276,42,42,False
+localization_min8,RelevanceRankAccuracy,Relevance Rank Accuracy,localization,facebook/dinov2-small-imagenet1k-1-layer,0.1824983090606625,10.0313144883112,3234,3276,42,42,False
+localization_min8,RelevanceRankAccuracy,Relevance Rank Accuracy,localization,google/mobilenet_v2_1.0_224,0.2284714717647704,9.955389922569324,3234,3276,42,42,False
+localization_min8,RelevanceRankAccuracy,Relevance Rank Accuracy,localization,microsoft/resnet-50,0.1990065640913063,9.376281071112333,3276,3276,42,42,False
+localization_min8,RelevanceRankAccuracy,Relevance Rank Accuracy,localization,microsoft/swin-tiny-patch4-window7-224,0.1784963726400374,8.522464335655801,3234,3276,42,42,False
+localization_min8,RelevanceRankAccuracy,Relevance Rank Accuracy,localization,resnet18,0.266283238248674,9.687832626172897,3276,3276,42,42,False
+localization_min8,RelevanceRankAccuracy,Relevance Rank Accuracy,localization,vit_b_16,0.1109927009285954,9.377106803961128,3234,3276,42,42,False
+localization_min8,TopKIntersection,Top-K Intersection,localization,all,0.1752460567282973,0.6058805698570462,22721,22932,42,294,False
+localization_min8,TopKIntersection,Top-K Intersection,localization,facebook/convnextv2-nano-1k-224,0.2506702929949441,0.6232106707624596,3234,3276,42,42,False
+localization_min8,TopKIntersection,Top-K Intersection,localization,facebook/dinov2-small-imagenet1k-1-layer,0.185835639748345,0.6148606928010567,3234,3276,42,42,False
+localization_min8,TopKIntersection,Top-K Intersection,localization,google/mobilenet_v2_1.0_224,0.0835294753966304,0.6140900801705398,3233,3276,42,42,False
+localization_min8,TopKIntersection,Top-K Intersection,localization,microsoft/resnet-50,0.1679280815208108,0.6042740046239284,3276,3276,42,42,False
+localization_min8,TopKIntersection,Top-K Intersection,localization,microsoft/swin-tiny-patch4-window7-224,0.1861826579057063,0.5835407422108643,3234,3276,42,42,False
+localization_min8,TopKIntersection,Top-K Intersection,localization,resnet18,0.2043879602674947,0.6065555345064202,3276,3276,42,42,False
+localization_min8,TopKIntersection,Top-K Intersection,localization,vit_b_16,0.14818828926415,0.5946322639240543,3234,3276,42,42,False
