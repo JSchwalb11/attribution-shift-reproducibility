@@ -41,6 +41,8 @@ checksums, recalculates clean estimates and bootstrap intervals, checks the
 reported pooled numerical results, and renders figures as PDF, SVG and PNG.
 Use `--points-only` for a faster preview without clean tracking intervals,
 the revised localization bootstrap, or the frontier sensitivity analyses.
+This mode renders Figure 3; the full run is required for Figure 2 with its
+clean bootstrap intervals.
 
 ## Evidence and verification scope
 
@@ -53,7 +55,7 @@ the revised localization bootstrap, or the frontier sensitivity analyses.
 | [Dedicated CPU timing](timing/) | Pooled operation means, paired contrasts and percentile intervals are recomputed from the supplied photo-resample draw means and draw multiplicities. The within-draw medians and wall-clock measurements are not rerun. |
 | [Repeatability and supporting evidence](supporting/) | Clean portion of Figure 3: means and quantiles are independently recomputed. Table B.1 availability, Focus, and other supporting values are checked from supplied pooled summaries; visible-object means and changes are recalculated from supplied counts and sums. |
 | [Paired results](paired/) | Figure 2B, paired portion of Figure 3, paired localization tracking, and held-out review statistics: publication-level numerical summaries support arithmetic and consistency checks, not re-estimation of effects or intervals from individual observations. |
-| [Numerical figures](figures/) | Recomputed clean results and the supplied publication-level paired summaries support regeneration of the plotted statistics. |
+| [Manuscript figures](figures/) | The manuscript's plotting scripts render Figures 2 and 3 from recomputed clean results and supplied full-precision pooled figure statistics. |
 
 The [measurement-version record](design/measurement-versions.md) distinguishes
 the original scoring-cost analysis from the later score-only corrections

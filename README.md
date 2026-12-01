@@ -19,6 +19,8 @@ The analysis runs on a CPU and exports the results and figures. See the [reprodu
 
 ## Results
 
+Both figures use the manuscript's original plotting code.
+
 [![Figure 2: attribution tracking and scoring cost](figures/previews/figure-2-numerical-reconstruction.png)](figures/previews/figure-2-numerical-reconstruction.pdf)
 
 **Figure 2.** Tracking and scoring cost across evaluation metrics. Entropy and thresholded support define the observed clean tracking–cost frontier.
