@@ -13,6 +13,10 @@ python reproduce.py --output ../reproduction-results
 
 The analysis runs on a CPU and exports the results and figures. See the [reproduction documentation](REPRODUCTION.md) for Windows setup, the tested environment, and the data and analyses.
 
+![Successful v1.0.0 reproduction terminal output](figures/previews/reproduction-success.png)
+
+*Successful v1.0.0 run (selected output).*
+
 ## Results
 
 [![Figure 2: attribution tracking and scoring cost](figures/previews/figure-2-numerical-reconstruction.png)](figures/previews/figure-2-numerical-reconstruction.pdf)
