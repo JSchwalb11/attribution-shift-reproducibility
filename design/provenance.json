@@ -1,6 +1,6 @@
 {
   "title": "Which metrics track attribution shift, and at what cost?",
-  "measurement_engine": "I2 audit, frozen registered study snapshot",
+  "measurement_engine": "Frozen registered study measurement implementation",
   "measurement_source_signature_sha256": "ca3bca97ca116da301378cdff18cfe2c033df362e4269dcf5588abac55050393",
   "registered_design_sha256": "74946b158eb509264a80fbd7e1c97e4f7ca215145c4f12e4b68c68a092e5224d",
   "photo_count": 50,

@@ -23,7 +23,7 @@ estimates and exact support counts. The second also recalculates the
 recalculate the secondary native available-case and localization-minimum-eight
 intervals represented in the original clean analysis, add `--all-intervals`.
 These are the original acquisition-only localization results, not the
-separately revised localization analysis.
+[revised final target-class localization analysis](../clean-localization/).
 
 Python 3.14.8, NumPy 2.4.6, SciPy 1.17.1 and pandas 3.0.5 are the versions
 used for local verification. The code uses standard Python 3.10+ and current

@@ -1,4 +1,4 @@
-"""Run the independent clean analysis and pooled-summary consistency checks."""
+"""Recompute the clean results, check archived summaries, and render figures."""
 from __future__ import annotations
 
 import argparse
@@ -45,6 +45,11 @@ def rows(name: str) -> list[dict[str, str]]:
         return list(csv.DictReader(f))
 
 
+def clean_rows(name: str) -> list[dict[str, str]]:
+    with (ROOT / "clean" / name).open(newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
 def check_design() -> dict[str, int]:
     photos = rows("photo-roster.csv")
     source = rows("source-provenance.csv")
@@ -64,6 +69,12 @@ def check_design() -> dict[str, int]:
     assert len(contracts) == len({(r["method"], r["metric"]) for r in contracts}) == 403
     assert len({r["method"] for r in contracts}) == 13
     assert len({r["metric"] for r in contracts}) == 31
+    assert [(r["image"], r["class_name"]) for r in photos] == [
+        (r["image"], r["class_name"]) for r in clean_rows("photos.csv")]
+    manifest = clean_rows("manifest.csv")
+    assert {(r["draw"], r["seed"]) for r in draws} == {
+        (r["draw"], r["seed"]) for r in manifest}
+    assert {r["checkpoint"] for r in checkpoints} == {r["model"] for r in manifest}
     provenance = json.loads((ROOT / "design" / "provenance.json").read_text())
     assert provenance["verified_shards"] == 588
     assert provenance["scheduled_observations_accounted_for"] == 2 * 50 * 7 * 42 * 13 * 31
@@ -75,7 +86,7 @@ def main() -> None:
     parser.add_argument("--output", type=Path, required=True,
                         help="Fresh directory outside the release for computed outputs")
     parser.add_argument("--points-only", action="store_true",
-                        help="Skip clean bootstrap intervals; recompute matched point estimates")
+                        help="Skip clean tracking and revised localization bootstrap intervals")
     args = parser.parse_args()
     output = args.output.resolve()
     if output.is_relative_to(ROOT):
@@ -97,15 +108,25 @@ def main() -> None:
         (output / name).mkdir(exist_ok=True)
         subprocess.run([sys.executable, str(ROOT / name / "reproduce.py"), *options],
                        cwd=ROOT, check=True)
+    completed = list(sections)
+    if not args.points_only:
+        subprocess.run([sys.executable, str(ROOT / "clean-localization" / "reproduce.py"),
+                        "--repo", str(ROOT), "--output", str(output / "clean-localization")],
+                       cwd=ROOT, check=True)
+        completed.append("clean-localization")
+    subprocess.run([sys.executable, str(ROOT / "dedup" / "check_clean_dedup.py"),
+                    "--repository", str(ROOT), "--output", str(output / "dedup")],
+                   cwd=ROOT, check=True)
+    completed.append("dedup")
     subprocess.run([sys.executable, str(ROOT / "figures" / "reproduce.py"),
-                    "--clean-results", str(output / "clean"),
+                    "--repository", str(ROOT), "--results", str(output),
                     "--output", str(output / "figures")], cwd=ROOT, check=True)
     report = {
         "verified_files": verified_files,
         "design": design,
         "clean_bootstrap_requested": not args.points_only,
-        "scope": "Clean independent statistical analysis; paired and supporting pooled-summary checks.",
-        "sections_completed": [*sections, "figures"],
+        "scope": "Independent clean statistical analysis and sensitivity checks; archived paired and supporting summary checks.",
+        "sections_completed": [*completed, "figures"],
     }
     (output / "release-checks.json").write_text(json.dumps(report, indent=2) + "\n")
     print(f"All requested reproducibility checks completed: {output}")

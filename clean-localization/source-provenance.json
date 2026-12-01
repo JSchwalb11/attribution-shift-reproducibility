@@ -1,0 +1,22 @@
+{
+  "source": "clean-analysis-ready-42-r2-20261124/clean-scores.parquet",
+  "source_sha256": "617beb41b69747b1d7ecd853295ba1e44f42e2bb0ca19c1b2a3c7cdc0f9d383a",
+  "source_expected_output": "publication-full42/clean-all50x42/localization-computation/Corrected-clean-localization-tracking.csv",
+  "source_expected_output_sha256": "350189160e989df9f10403e5b56d04cba69ec1221ae9bf68f0334e15ca0e164a",
+  "source_rows_projected": 955500,
+  "condition": "clean",
+  "measured_rows_per_metric": 164892,
+  "missing_reference_rows_per_metric": 26208,
+  "newly_recovered_rows": 543295,
+  "recovered_rows_by_metric": {
+    "RelevanceMassAccuracy": 108679,
+    "AUC": 108654,
+    "PointingGame": 108654,
+    "RelevanceRankAccuracy": 108654,
+    "TopKIntersection": 108654
+  },
+  "public_clean_roster_sha256": "0c9e7002ac6aca467c9653c0cae827e4610d7e075bd3506f2dccfbfadb956b69",
+  "original_measured_scores_verified_against_public_clean_shards": true,
+  "projection_sha256": "64f1eb9abc62460275e0404f20d19b716f127826fb26e826700167d0c67fa71c",
+  "schema": "raw float64 and measured bool on checkpoint/draw, method, image, metric axes; explicit axis labels"
+}
