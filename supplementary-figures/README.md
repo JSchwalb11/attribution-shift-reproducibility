@@ -6,30 +6,30 @@ The strips come from pages 5–11 of the original figure supplement. Image panel
 
 ## 1. ConvNeXt V2 Nano
 
-[![Paired attribution maps and TV values for ConvNeXt V2 Nano](strips/01-convnext-v2-nano.png)](strips/01-convnext-v2-nano.png)
+[![Paired attribution maps and TV values for ConvNeXt V2 Nano](strips/01-convnext-v2-nano-with-inputs.png)](strips/01-convnext-v2-nano-with-inputs.png)
 
 ## 2. DINOv2 Small
 
-[![Paired attribution maps and TV values for DINOv2 Small](strips/02-dinov2-small.png)](strips/02-dinov2-small.png)
+[![Paired attribution maps and TV values for DINOv2 Small](strips/02-dinov2-small-with-inputs.png)](strips/02-dinov2-small-with-inputs.png)
 
 ## 3. MobileNetV2
 
-[![Paired attribution maps and TV values for MobileNetV2](strips/03-mobilenetv2.png)](strips/03-mobilenetv2.png)
+[![Paired attribution maps and TV values for MobileNetV2](strips/03-mobilenetv2-with-inputs.png)](strips/03-mobilenetv2-with-inputs.png)
 
 ## 4. ResNet-18
 
-[![Paired attribution maps and TV values for ResNet-18](strips/04-resnet-18.png)](strips/04-resnet-18.png)
+[![Paired attribution maps and TV values for ResNet-18](strips/04-resnet-18-with-inputs.png)](strips/04-resnet-18-with-inputs.png)
 
 ## 5. ResNet-50
 
-[![Paired attribution maps and TV values for ResNet-50](strips/05-resnet-50.png)](strips/05-resnet-50.png)
+[![Paired attribution maps and TV values for ResNet-50](strips/05-resnet-50-with-inputs.png)](strips/05-resnet-50-with-inputs.png)
 
 ## 6. Swin-T
 
-[![Paired attribution maps and TV values for Swin-T](strips/06-swin-t.png)](strips/06-swin-t.png)
+[![Paired attribution maps and TV values for Swin-T](strips/06-swin-t-with-inputs.png)](strips/06-swin-t-with-inputs.png)
 
 ## 7. ViT-B/16
 
-[![Paired attribution maps and TV values for ViT-B/16](strips/07-vit-b-16.png)](strips/07-vit-b-16.png)
+[![Paired attribution maps and TV values for ViT-B/16](strips/07-vit-b-16-with-inputs.png)](strips/07-vit-b-16-with-inputs.png)
 
 [Aggregate supporting figures](../supporting/aggregate-figures/README.md) · [Reproduction documentation](../REPRODUCTION.md)
