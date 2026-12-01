@@ -1,8 +1,8 @@
 # Supplementary attribution strip gallery
 
-The seven checkpoint strips compare attribution to **English springer** on clean and perturbed inputs across 13 explainer configurations. Each column shows the two attribution heatmaps and their observed total variation (TV). The plots use the same color scale; TV is measured on the original maps, not on the displayed tiles.
+The seven checkpoint strips compare attribution to **English springer** on clean and perturbed inputs across 13 explainer configurations. The input image column shows the two images; each explainer column shows the paired attribution heatmaps and their observed total variation (TV). The plots use the same color scale; TV is measured on the original maps, not on the displayed tiles.
 
-The strips come from pages 5–11 of the original figure supplement. Heatmaps, labels, TV values, and legends are unchanged. Input photographs and case-setting footers are omitted. Click a strip to open the full-resolution PNG.
+The strips come from pages 5–11 of the original figure supplement. Image panels, heatmaps, labels, TV values, and legends are unchanged. Click a strip to open the full-resolution PNG.
 
 ## 1. ConvNeXt V2 Nano
 
