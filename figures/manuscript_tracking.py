@@ -173,7 +173,7 @@ def paired_panel(fig, rows, mosaic_pairs):
           7.35, color=QUIET)
     label(fig, .06, .30, "27 metrics include all 50 images. IROF includes 48. Consistency and relative representation stability include 29.",
           7.35, color=QUIET)
-    label(fig, .06, .10, f"Focus (metric 31) uses 2×2 mosaics. Both conditions yielded scores for {mosaic_pairs:,} mosaic pairs (Supplement, p. 13).",
+    label(fig, .06, .10, f"Focus (metric 31) uses 2×2 mosaics. Both conditions yielded scores for {mosaic_pairs:,} mosaic pairs.",
           7.35, color=INK)
 
 
@@ -198,7 +198,7 @@ def render(data_dir: Path, output_stem: Path):
         assert mosaic_pairs == 191033
         paired_panel(fig, paired, mosaic_pairs)
         fig.savefig(output_stem.with_suffix(".pdf"), metadata={"CreationDate": None, "ModDate": None})
-        fig.savefig(output_stem.with_suffix(".png"), dpi=250)
+        fig.savefig(output_stem.with_suffix(".png"), dpi=600)
         plt.close(fig)
 
 

@@ -1,0 +1,59 @@
+{
+  "source": "Original 13-page supplementary notebook and figure-ready aggregate input tables",
+  "source_scripts": [
+    "research/cohort-figure-set/supplement/coverage.py",
+    "research/cohort-figure-set/supplement/architecture.py",
+    "research/cohort-figure-set/supplement/roster.py",
+    "research/cohort-figure-set/supplement/render.py (histograms only)"
+  ],
+  "data": [
+    {
+      "file": "availability-by-condition-model-metric.csv",
+      "source": "research/cohort-current-figures/data/availability-by-condition-model-metric.csv",
+      "source_sha256": "8b7e9568fd3c46505ca687b44418df46030454f4bfa9e0c3d8727f352251962f",
+      "selection": "Full input: all rows are aggregate."
+    },
+    {
+      "file": "focus-summary.csv",
+      "source": "research/cohort-current-figures/data/focus-summary.csv",
+      "source_sha256": "83ae965dd3e2218dccc5a5bf06d2666d68493eb99d7cb22342aed4c0dcb7e485",
+      "selection": "Full-cohort aggregates for the 13 configurations plotted, excluding the unused magnitude-only SmoothGrad control."
+    },
+    {
+      "file": "native-metric-summary.csv",
+      "source": "research/cohort-current-figures/data/native-metric-summary.csv",
+      "source_sha256": "6df572fd8cb107ade69c0838b6ed95815c4fb23abe80700dd6ca78499d11d138",
+      "selection": "Matched and available aggregate rows used by the plotting code; omit alternative localization_min8 rows."
+    },
+    {
+      "file": "metric-roster.csv",
+      "source": "research/cohort-current-figures/data/metric-roster.csv",
+      "source_sha256": "bc2146072c322261670419f76de8f88953f56b3e1b5862e225aae1185d7e3ca5",
+      "selection": "Full input: all rows are aggregate."
+    },
+    {
+      "file": "corrected-localization.csv",
+      "source": "research/cohort-current-figures/data/corrected-localization.csv",
+      "source_sha256": "350189160e989df9f10403e5b56d04cba69ec1221ae9bf68f0334e15ca0e164a",
+      "selection": "Only minimum-20-photos aggregate rows used in the checkpoint plot."
+    },
+    {
+      "file": "corrected-maxsensitivity.csv",
+      "source": "research/cohort-current-figures/data/corrected-maxsensitivity.csv",
+      "source_sha256": "062d94be5925f2b375149cd5e291f95578e9e4272fb68bc71a73563ac1ec8169",
+      "selection": "Full input: all rows are aggregate."
+    },
+    {
+      "file": "tv-peer-summaries.csv",
+      "source": "research/cohort-current-figures/data/tv-peer-summaries.csv",
+      "source_sha256": "3cdae7901e34f837014d61943db74ecd31b5e16307699aa942599c12df0eefa8",
+      "selection": "Only the 13 pooled across-checkpoint aggregates shown in the original histograms."
+    },
+    {
+      "file": "tv-peer-histograms.json",
+      "source": "research/cohort-current-figures/data/tv-peer-histograms.json",
+      "source_sha256": "3705c3629aae668e30dfdc5d34110279cc3234701a33d5355b3cd2986250ae19",
+      "selection": "Only 13 pooled histograms used in the figure; counts and bin edges unchanged."
+    }
+  ]
+}

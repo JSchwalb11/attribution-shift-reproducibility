@@ -76,7 +76,7 @@ def render_paper_tracking(repo, results, output, stem="figure-2-numerical-recons
                     tracking.paired_panel(fig, paired, mosaic_pairs)
                     output.mkdir(parents=True, exist_ok=True)
                     fig.savefig(output / f"{stem}.pdf", metadata={"CreationDate": None, "ModDate": None})
-                    fig.savefig(output / f"{stem}.png", dpi=250)
+                    fig.savefig(output / f"{stem}.png", dpi=600)
                     # SVG is an additional vector export of the same figure.
                     with plt.rc_context({"svg.hashsalt": "manuscript-figure-2"}):
                         fig.savefig(output / f"{stem}.svg", metadata={"Date": None})

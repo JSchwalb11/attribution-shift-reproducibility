@@ -1,0 +1,32 @@
+metric,paper_label,category
+AUC,AUC (Area under ROC),localization
+AverageSensitivity,Average Sensitivity,stability
+Completeness,Completeness,axiomatic
+Complexity,Complexity,complexity
+Consistency,Consistency,stability
+Continuity,Continuity,stability
+EffectiveComplexity,Effective Complexity,complexity
+FeatureAgreement,Feature Agreement,faithfulness
+Focus,Focus,localization
+IROF,IROF,faithfulness
+Infidelity,Infidelity,faithfulness
+InputInvariance,Input Invariance,axiomatic
+LocalLipschitzEstimate,Local Lipschitz Estimate,stability
+MaxSensitivity,Max Sensitivity,stability
+MonotonicityNguyen,Monotonicity (Nguyen),faithfulness
+PairwiseRankAgreement,Pairwise Rank Agreement,faithfulness
+PointingGame,Pointing Game,localization
+RankAgreement,Rank Agreement,faithfulness
+RankCorrelation,Rank Correlation,faithfulness
+RegionPerturbation,Region Perturbation,faithfulness
+RelativeInputStability,Relative Input Stability,stability
+RelativeOutputStability,Relative Output Stability,stability
+RelativeRepresentationStability,Relative Representation Stability,stability
+RelevanceMassAccuracy,Relevance Mass Accuracy,localization
+RelevanceRankAccuracy,Relevance Rank Accuracy,localization
+Sensitivity,Sensitivity,stability
+SignRankAgreement,Sign Rank Agreement,faithfulness
+SignedRankAgreement,Signed Rank Agreement,faithfulness
+Sparseness,Sparseness,complexity
+Sufficiency,Sufficiency,faithfulness
+TopKIntersection,Top-K Intersection,localization

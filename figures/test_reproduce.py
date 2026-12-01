@@ -32,7 +32,9 @@ class ManuscriptFigureTests(unittest.TestCase):
             }), encoding="utf-8")
             reproduce.tracking_figure(ROOT, results, outputs)
             with Image.open(outputs / "figure-2-numerical-reconstruction.png") as figure:
-                self.assertEqual(figure.size, (1625, 1847))
+                self.assertEqual(figure.size, (3900, 4433))
+                self.assertAlmostEqual(figure.info["dpi"][0], 600, delta=.01)
+                self.assertAlmostEqual(figure.info["dpi"][1], 600, delta=.01)
             self.assertTrue((outputs / "figure-2-numerical-reconstruction.pdf").is_file())
 
     def test_points_only_does_not_emit_incomplete_manuscript_figure(self):
@@ -72,7 +74,9 @@ class ManuscriptFigureTests(unittest.TestCase):
             }), encoding="utf-8")
             reproduce.repeat_figure(ROOT, results, outputs)
             with Image.open(outputs / "figure-3-numerical-reconstruction.png") as figure:
-                self.assertEqual(figure.size, (1744, 1092))
+                self.assertEqual(figure.size, (4272, 2676))
+                self.assertAlmostEqual(figure.info["dpi"][0], 600, delta=.01)
+                self.assertAlmostEqual(figure.info["dpi"][1], 600, delta=.01)
             self.assertTrue((outputs / "figure-3-numerical-reconstruction.pdf").is_file())
 
 

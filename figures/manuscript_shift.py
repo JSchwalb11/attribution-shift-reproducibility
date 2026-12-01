@@ -82,7 +82,7 @@ def render(data_dir: Path, output_stem: Path):
         txt(.06,4.15,"Boxes span the middle 50% of 10,000 bootstrap estimates. The line marks the median.",7.7,color=SUB)
         txt(.06,4.34,"Whiskers span the central 95%. A single mark at zero denotes identical clean maps across all 42 seeds.",7.7,color=SUB)
         for ext in ("pdf","png","svg"):
-            fig.savefig(output_stem.with_suffix("."+ext),facecolor="white",dpi=245,
+            fig.savefig(output_stem.with_suffix("."+ext),facecolor="white",dpi=600,
                         **({"metadata":{"CreationDate":None,"ModDate":None}} if ext=="pdf" else
                            {"metadata":{"Date":None}} if ext=="svg" else {}))
         plt.close(fig)

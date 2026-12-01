@@ -1,0 +1,9 @@
+model,metric,mean_rho,rho_low,rho_high,valid_bootstrap,eligible_pair_blocks,scope
+all,MaxSensitivity,0.08214409187393308,0.05147063551636283,0.10920815969591512,1000,22890,corrected registered score-only; no repaired runtime
+facebook/convnextv2-nano-1k-224,MaxSensitivity,0.11178331447141311,0.06366710503741806,0.15816142312954995,1000,3276,corrected registered score-only; no repaired runtime
+facebook/dinov2-small-imagenet1k-1-layer,MaxSensitivity,0.12629269300871018,0.0686478709696958,0.17491362328580365,1000,3276,corrected registered score-only; no repaired runtime
+google/mobilenet_v2_1.0_224,MaxSensitivity,0.04981734271396357,-0.01075996429879228,0.11325681246163286,1000,3234,corrected registered score-only; no repaired runtime
+microsoft/resnet-50,MaxSensitivity,0.022885696403103364,-0.014779180844891762,0.060423941620862606,1000,3276,corrected registered score-only; no repaired runtime
+microsoft/swin-tiny-patch4-window7-224,MaxSensitivity,0.10367291548248177,0.05816209444545148,0.14481198996451047,1000,3276,corrected registered score-only; no repaired runtime
+resnet18,MaxSensitivity,0.08179145450995824,-0.0027141409562432954,0.15756747858960443,1000,3276,corrected registered score-only; no repaired runtime
+vit_b_16,MaxSensitivity,0.07876522652790141,0.01944989517575902,0.13618578692192718,1000,3276,corrected registered score-only; no repaired runtime
