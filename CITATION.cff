@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use the numerical evidence in this repository, please cite the archived dataset version and associated article."
 type: dataset
 title: "Numerical evidence and analysis for Which metrics track attribution shift, and at what cost?"
-version: "1.0.2"
+version: "1.0.3"
 authors:
   - family-names: Schwalb
     given-names: Joseph

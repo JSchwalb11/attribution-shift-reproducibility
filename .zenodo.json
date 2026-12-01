@@ -1,6 +1,6 @@
 {
   "title": "Numerical evidence and analysis for Which metrics track attribution shift, and at what cost?",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "upload_type": "dataset",
   "description": "Numerical evidence and CPU-only analysis for the attribution-shift study. Reproduces clean tracking and scoring cost, revised target-class localization, repeatability, deduplication and frontier sensitivity; recomputes pooled dedicated CPU timing results from compact numerical inputs. Includes checked publication-level paired and supporting summaries, the manuscript plotting code, an attribution strip gallery, aggregate supporting figures, design provenance, and 30 original study-created visible-region annotations. Original data are CC BY 4.0; original analysis code is MIT-licensed. The deposit does not repeat measurement acquisition or redistribute standalone source photographs or model weights.",
   "creators": [
