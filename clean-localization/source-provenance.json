@@ -8,6 +8,7 @@
   "measured_rows_per_metric": 164892,
   "missing_reference_rows_per_metric": 26208,
   "newly_recovered_rows": 543295,
+  "original_measured_rows_retained": 281165,
   "recovered_rows_by_metric": {
     "RelevanceMassAccuracy": 108679,
     "AUC": 108654,

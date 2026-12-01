@@ -19,6 +19,7 @@ DATA_FILE = "clean-target-class-scores.npz"
 METRICS = ["AUC", "PointingGame", "RelevanceMassAccuracy", "RelevanceRankAccuracy", "TopKIntersection"]
 N_BOOT = 1000
 BOOT_SEED = 20261122
+SCORE_ROUNDOFF_TOLERANCE = 1e-15
 
 
 def digest(path):
@@ -47,6 +48,64 @@ def public_axes(repo):
     return manifest, photos, methods, np.asarray(pairs, dtype=int)
 
 
+def reference_coverage(manifest, photos, measured):
+    """Count distinct image/checkpoint references, not repeated score cells."""
+    if (measured.ndim != 4 or measured.dtype != bool
+            or measured.shape[0] != len(manifest) or measured.shape[2] != len(photos)
+            or not all(measured.shape)):
+        raise ValueError("Unexpected reference coverage array")
+    # Target annotation availability is a property of the image/checkpoint.
+    # Verify the assumption instead of treating an arbitrary endpoint as its proxy.
+    mask = measured[:, 0, :, 0]
+    if not np.array_equal(measured, np.broadcast_to(
+            mask[:, None, :, None], measured.shape)):
+        raise ValueError("Target-reference availability differs by explainer or metric")
+    checkpoints = manifest.groupby("model", sort=True).indices
+    checkpoint_names = []
+    checkpoint_masks = []
+    for checkpoint, indices in checkpoints.items():
+        rows = mask[indices]
+        if not (rows == rows[0]).all():
+            raise ValueError("Target-reference availability differs across draws")
+        checkpoint_names.append(checkpoint)
+        checkpoint_masks.append(rows[0])
+    available = np.stack(checkpoint_masks)
+
+    def summarize(group):
+        covered, total = int(group.sum()), int(group.size)
+        return {"available_references": covered, "scheduled_references": total,
+                "unavailable_references": total - covered,
+                "coverage_fraction": covered / total}
+
+    by_class = pd.DataFrame([
+        {"class_name": name, **summarize(available[:, indices])}
+        for name, indices in photos.groupby("class_name", sort=True).indices.items()
+    ])
+    by_checkpoint = pd.DataFrame([
+        {"checkpoint": name, **summarize(row)}
+        for name, row in zip(checkpoint_names, available)
+    ])
+    return by_class, by_checkpoint, summarize(available)
+
+
+def projection_retention(old_raw, old_measured, new_raw, new_measured):
+    """Verify that the revised scores add previously unavailable observations."""
+    if not (old_raw.shape == old_measured.shape == new_raw.shape == new_measured.shape):
+        raise ValueError("Inconsistent score projection shapes")
+    if (old_measured & ~new_measured).any():
+        raise ValueError("A previously measured localization value was removed")
+    if not (np.isfinite(old_raw[old_measured]).all()
+            and np.isfinite(new_raw[new_measured]).all()):
+        raise ValueError("Non-finite measured localization score")
+    max_difference = float(np.abs(old_raw[old_measured] -
+                                  new_raw[old_measured]).max(initial=0.))
+    if max_difference > SCORE_ROUNDOFF_TOLERANCE:
+        raise ValueError("A previously measured localization value was changed")
+    return {"retained_measured_rows": int(old_measured.sum()),
+            "newly_recovered_rows": int((new_measured & ~old_measured).sum()),
+            "max_abs_score_difference": max_difference}
+
+
 def load_observations(repo, data):
     manifest, photos, methods, pairs = public_axes(repo)
     provenance = json.loads((data / "source-provenance.json").read_text())
@@ -68,17 +127,34 @@ def load_observations(repo, data):
     np.testing.assert_array_equal(measured.sum(axis=(0, 1, 2)), [164892] * 5)
     if not ((raw[measured] >= 0) & (raw[measured] <= 1 + 1e-12)).all():
         raise ValueError("Localization scores outside their native [0,1] range")
+    roster = pd.read_csv(repo / "clean" / "metric-roster.csv")
+    metric_indices = [roster.metric.tolist().index(k) for k in METRICS]
+    retained = {"retained_measured_rows": 0, "newly_recovered_rows": 0,
+                "max_abs_score_difference": 0.}
     tv = []
-    for row in manifest.itertuples():
+    for k, row in enumerate(manifest.itertuples()):
         p = (repo / "clean" / row.file).resolve()
         if not p.is_relative_to(repo / "clean") or digest(p) != row.compact_sha256:
             raise ValueError("Public clean observed-TV shard failed checksum")
         with np.load(p, allow_pickle=False) as a:
             tv.append(a["tv"])
+            stats = projection_retention(a["raw"][:, :, metric_indices],
+                                         a["status"][:, :, metric_indices] == "measured",
+                                         raw[k], measured[k])
+            for c in ("retained_measured_rows", "newly_recovered_rows"):
+                retained[c] += stats[c]
+            retained["max_abs_score_difference"] = max(
+                retained["max_abs_score_difference"], stats["max_abs_score_difference"])
     tv = np.stack(tv)
     if tv.shape != (294,78,50) or not np.isfinite(tv).all() or not ((tv >= 0) & (tv <= 1 + 1e-10)).all():
         raise ValueError("Unexpected clean observed TV")
-    return manifest, photos, pairs, raw, tv
+    if (retained["retained_measured_rows"] != provenance["original_measured_rows_retained"]
+            or retained["newly_recovered_rows"] != provenance["newly_recovered_rows"]):
+        raise ValueError("Score-version projection counts differ")
+    coverage = reference_coverage(manifest, photos, measured)
+    if (coverage[2]["available_references"], coverage[2]["scheduled_references"]) != (302, 350):
+        raise ValueError("Unexpected image/checkpoint reference coverage")
+    return manifest, photos, pairs, raw, tv, coverage, retained
 
 
 def rank_rho(x, y, valid):
@@ -138,7 +214,7 @@ def aggregate_rho(shard_id, eligible_n, rho, draw_ix, n_draws, n_models):
 
 
 def calculate(repo, data, workers, numpy_only):
-    manifest, photos, pairs, raw, tv = load_observations(repo, data)
+    manifest, photos, pairs, raw, tv, coverage, retained = load_observations(repo, data)
     n_draws, n_models = manifest.draw.nunique(), manifest.model.nunique()
     weights, draw_ix = resamples(photos, n_draws)
     results = []
@@ -174,7 +250,7 @@ def calculate(repo, data, workers, numpy_only):
                             "ci95_high": float(ci[1]), "valid_bootstrap": n_valid})
             del rr
             print(f"Recomputed {metric}", flush=True)
-    return pd.DataFrame(results)
+    return pd.DataFrame(results), coverage, retained
 
 
 def verify(result, data):
@@ -204,13 +280,17 @@ def main():
         p.error("Use a separate output folder and at least one worker")
     if out.exists() and any(out.iterdir()):
         p.error("Output folder must be empty")
-    result = calculate(repo, HERE, args.workers, args.numpy_only)
+    result, (class_coverage, checkpoint_coverage, pooled_coverage), retained = calculate(
+        repo, HERE, args.workers, args.numpy_only)
     discrepancy = verify(result, HERE)
     out.mkdir(parents=True, exist_ok=True)
     result.to_csv(out / "revised-clean-localization.csv", index=False)
+    class_coverage.to_csv(out / "coverage-by-class.csv", index=False)
+    checkpoint_coverage.to_csv(out / "coverage-by-checkpoint.csv", index=False)
     report = {"scope": "Revised clean target-class scalar localization only",
               "metrics": 5, "bootstrap_attempts": N_BOOT, "bootstrap_seed": BOOT_SEED,
-              "absolute_tolerance": 2e-6, "max_abs_discrepancy": discrepancy}
+              "absolute_tolerance": 2e-6, "max_abs_discrepancy": discrepancy,
+              "reference_coverage": pooled_coverage, "original_score_projection": retained}
     (out / "verification.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(result.to_string(index=False))
     print(json.dumps(report, indent=2))

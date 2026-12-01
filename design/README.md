@@ -2,6 +2,9 @@
 
 The roster describes the final 50-image, 42-draw registered study.
 
+See [measurement versions](measurement-versions.md) for verified differences
+between the original timed acquisition and final corrected score ledger.
+
 | File | Purpose |
 |---|---|
 | `photo-roster.csv` | Stable historical image identifier, class, historical split label, and archived JPEG/input checksums. The internal file-location column is omitted. |

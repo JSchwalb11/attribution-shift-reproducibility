@@ -21,6 +21,8 @@ The script writes a PDF, SVG and PNG per figure. It needs Python and matplotlib.
 The README previews were rendered from a full reproduction; a separate
 notebook (`numerical-views.ipynb`) provides an interactive entry point. For
 the root runner's `--points-only` mode Figure 2 omits clean intervals.
+All three export formats are deterministic across repeated renders in the
+same tested locked environment; font rendering may vary across platforms.
 The plot code reads the computed clean interval CSV and supporting bootstrap JSON,
 and the supplied paired summary CSVs; it does not read the expected
 clean validation CSVs.

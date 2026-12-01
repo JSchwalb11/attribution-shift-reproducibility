@@ -1,0 +1,17 @@
+{
+  "source": "Matched clean CPU timing session; three scoring operations on resident attribution magnitudes",
+  "source_timing_summary_sha256": "752b836d62ebe157dab57274f56c02d79f79b20e5acce12f62f2cbf9802fdce4",
+  "source_timing_receipt_sha256": "5f299e39224da2449c6aa2db32b662ab163776cf981bc7747e1f1eb543507137",
+  "source_verification_sha256": "38efb8c4ef1b1a7ecb9a4134ebbcf56a7c656e4aa44fa84b563296edda0df9f8",
+  "source_summary_code_sha256": "25bb89d9cfde312a15133312971d8c21a7d70af5e971cd6eb523e9251f798b42",
+  "source_cohort_manifest_sha256": "4474a1737a3fe9dbfcb27521ba06e533d0489bf452e4bd9eead969dc0d4a3375",
+  "source_photo_roster_sha256": "1e665fe1ddd4a1c67579cb9aafdea69d38fe5765ecaa3283540d526443a6cb77",
+  "verified_source_shards": 294,
+  "all_clean_pairs": 1146600,
+  "matched_clean_pairs": 1038722,
+  "matched_clean_blocks": 22050,
+  "shared_draws": 42,
+  "bootstrap_replicates": 1000,
+  "projection_sha256": "e4336a5458ff172aea2f6c8748138a2a01f41bba63ee1ae5c9f2f6a11178bd3c",
+  "projection": "Median per eligible block and photo resample; mean within each source checkpoint and draw; pooled equally across seven checkpoints before anonymous export. Draw multiplicities preserve paired aggregation across the three operations. Both draw and resample indexes were reordered without labels. The entire matched eligibility mask of each source shard agreed with that reconstructed from the public clean numerical evidence. All source timing shard checksums matched their timing receipt."
+}

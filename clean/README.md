@@ -26,7 +26,8 @@ These are the original acquisition-only localization results, not the
 [revised final target-class localization analysis](../clean-localization/).
 
 Python 3.14.8, NumPy 2.4.6, SciPy 1.17.1 and pandas 3.0.5 are the versions
-used for local verification. The code uses standard Python 3.10+ and current
+used for local verification. The pinned dependencies require Python 3.11+
+and the code uses current
 NumPy/SciPy/pandas APIs. The clean statistical calculation can use a locally
 installed C++17 compiler with OpenMP for acceleration; no compiler is
 required if using `--numpy-only`. The accelerated code is compiled only in a

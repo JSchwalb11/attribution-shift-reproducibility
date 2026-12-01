@@ -26,7 +26,9 @@ plt.rcParams.update({
     "axes.spines.top": False, "axes.spines.right": False,
     "axes.edgecolor": "#83919A", "axes.labelcolor": INK,
     "xtick.color": INK, "ytick.color": INK, "pdf.fonttype": 42,
-    "svg.fonttype": "none", "axes.unicode_minus": True,
+    "svg.fonttype": "none", "svg.hashsalt": "attribution-shift-reproducibility",
+    "axes.unicode_minus": True,
+    "axes.unicode_minus": True,
 })
 
 
@@ -37,8 +39,13 @@ def read_csv(path):
 
 def write_figure(fig, output, stem):
     for suffix in ("pdf", "svg", "png"):
+        metadata = {"Creator": "Clean-room numerical reconstruction"}
+        if suffix == "pdf":
+            metadata.update({"CreationDate": None, "ModDate": None})
+        elif suffix == "svg":
+            metadata["Date"] = None
         fig.savefig(output / (stem + "." + suffix), dpi=180,
-                    facecolor="white", metadata={"Creator": "Clean-room numerical reconstruction"})
+                    facecolor="white", metadata=metadata)
     plt.close(fig)
 
 

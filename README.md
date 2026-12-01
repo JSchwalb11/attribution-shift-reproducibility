@@ -5,11 +5,13 @@ Numerical evidence, analysis code, and reproducible figures for the study of att
 ## Reproduce the results
 
 ```sh
+python -m venv .venv
+. .venv/bin/activate
 python -m pip install -r requirements.txt
 python reproduce.py --output ../reproduction-results
 ```
 
-The analysis runs on a CPU and exports the results and figures. See the [reproduction documentation](REPRODUCTION.md) for the tested environment, data inputs, and verification scope.
+The analysis runs on a CPU and exports the results and figures. See the [reproduction documentation](REPRODUCTION.md) for Windows setup, the tested environment, and the data and analyses.
 
 ## Results
 

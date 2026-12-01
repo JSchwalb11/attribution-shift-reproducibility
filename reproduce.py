@@ -86,7 +86,7 @@ def main() -> None:
     parser.add_argument("--output", type=Path, required=True,
                         help="Fresh directory outside the release for computed outputs")
     parser.add_argument("--points-only", action="store_true",
-                        help="Skip clean tracking and revised localization bootstrap intervals")
+                        help="Skip clean tracking and revised localization intervals and frontier sensitivity")
     args = parser.parse_args()
     output = args.output.resolve()
     if output.is_relative_to(ROOT):
@@ -114,10 +114,17 @@ def main() -> None:
                         "--repo", str(ROOT), "--output", str(output / "clean-localization")],
                        cwd=ROOT, check=True)
         completed.append("clean-localization")
+        subprocess.run([sys.executable, str(ROOT / "sensitivity" / "reproduce.py"),
+                        "--repository", str(ROOT), "--output", str(output / "sensitivity")],
+                       cwd=ROOT, check=True)
+        completed.append("sensitivity")
     subprocess.run([sys.executable, str(ROOT / "dedup" / "check_clean_dedup.py"),
                     "--repository", str(ROOT), "--output", str(output / "dedup")],
                    cwd=ROOT, check=True)
     completed.append("dedup")
+    subprocess.run([sys.executable, str(ROOT / "timing" / "reproduce.py"),
+                    "--output", str(output / "timing")], cwd=ROOT, check=True)
+    completed.append("timing")
     subprocess.run([sys.executable, str(ROOT / "figures" / "reproduce.py"),
                     "--repository", str(ROOT), "--results", str(output),
                     "--output", str(output / "figures")], cwd=ROOT, check=True)
@@ -125,7 +132,7 @@ def main() -> None:
         "verified_files": verified_files,
         "design": design,
         "clean_bootstrap_requested": not args.points_only,
-        "scope": "Independent clean statistical analysis and sensitivity checks; archived paired and supporting summary checks.",
+        "scope": "Clean statistical analysis and sensitivity checks, pooled timing reaggregation, and supplied paired and supporting summary checks.",
         "sections_completed": [*completed, "figures"],
     }
     (output / "release-checks.json").write_text(json.dumps(report, indent=2) + "\n")
