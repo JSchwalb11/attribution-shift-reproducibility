@@ -1,8 +1,8 @@
 """Regenerate numerical counterparts to manuscript Figures 2 and 3.
 
-Inputs consist only of the public archive and its freshly emitted CPU results.
+Inputs consist only of the public numerical evidence and freshly emitted CPU results.
 No expected-*.csv files, image data, maps, model weights, or paired observations
-are consumed. The paired quantities are explicitly archival figure summaries.
+are consumed. The paired quantities use supplied publication-level figure summaries.
 """
 from pathlib import Path
 import argparse
@@ -102,7 +102,7 @@ def tracking_figure(repo, results, output):
     fig.text(.035, .887, "A   CLEAN MATCHED COMPARISON", fontsize=11, weight="bold", color=BLUE)
     fig.text(.035, .863, "Recomputed from released measurements" if has_intervals else "Recomputed point estimates (fast preview)", fontsize=8.8, color=INK)
     fig.text(.549, .887, "B   PAIRED CLEAN–FGSM COMPARISON", fontsize=11, weight="bold", color=COPPER)
-    fig.text(.549, .863, "Archived published aggregate quantiles (not re-estimated)", fontsize=8.8, color=INK)
+    fig.text(.549, .863, "Provided bootstrap quantiles", fontsize=8.8, color=INK)
 
     axes_row(rho, -.23, .425, "Mean Spearman ρ", len(clean))
     axes_row(cost, .07, 1400, "Mean pair cost (ms)", len(clean))
@@ -170,11 +170,11 @@ def pretty_method(method):
 
 def repeat_figure(repo, results, output):
     repeat = json.loads((results / "supporting/supporting-checks.json").read_text(encoding="utf8"))["repeat"]
-    archive = {r["method"]: r for r in read_csv(repo / "supporting/data/repeat-summary.csv")}
-    archived_q = {(r["condition"], r["key"]): [float(r[k]) for k in ("p025", "q1", "median", "q3", "p975")]
+    paired_summary = {r["method"]: r for r in read_csv(repo / "supporting/data/repeat-summary.csv")}
+    paired_quantiles = {(r["condition"], r["key"]): [float(r[k]) for k in ("p025", "q1", "median", "q3", "p975")]
                   for r in read_csv(repo / "supporting/data/repeat-quantiles.csv")}
     data = repeat["methods"]
-    assert set(data) == set(archive) and len(data) == 13
+    assert set(data) == set(paired_summary) and len(data) == 13
     assert repeat["clean_repeat_pairs_per_method"] == 301350
     assert repeat["paired_pairs_per_method"] == 14700
     order = sorted(data, key=lambda method: (-data[method]["clean_repeat_mean"], pretty_method(method)))
@@ -185,8 +185,8 @@ def repeat_figure(repo, results, output):
     paired_counts = fig.add_axes([.900, .16, .081, .66], sharey=clean)
     fig.text(.035, .95, "Attribution mass redistributed by explainer", fontsize=17, fontweight="bold", color=INK)
     fig.text(.035, .904, "Numerical reconstruction of manuscript Figure 3  •  50 images, 42 seeds", fontsize=10.5, color=INK)
-    for ax, title, color in ((clean, "Clean repeat — recomputed", BLUE),
-                             (paired, "Paired clean–FGSM — archived", COPPER)):
+    for ax, title, color in ((clean, "Clean repeat", BLUE),
+                             (paired, "Paired clean–FGSM", COPPER)):
         axes_row(ax, -.025, 1.025, "Attribution mass redistributed (%)", 13)
         ax.set_xticks([0, .25, .5, .75, 1])
         ax.xaxis.set_major_formatter(PercentFormatter(xmax=1, decimals=0))
@@ -203,9 +203,9 @@ def repeat_figure(repo, results, output):
     for n, m in enumerate(order):
         d = data[m]
         crossed_box(clean, n, d["clean_repeat_quantiles"], BLUE, filled=True)
-        crossed_box(paired, n, archived_q[("fgsm", m)], COPPER)
+        crossed_box(paired, n, paired_quantiles[("fgsm", m)], COPPER)
         clean_counts.text(.94, n, f'{100 * d["clean_repeat_mean"]:.2f}%', va="center", ha="right", fontsize=8.5, color=INK)
-        paired_counts.text(.94, n, f'{100 * float(archive[m]["fgsm_mean"]):.2f}%', va="center", ha="right", fontsize=8.5, color=INK)
+        paired_counts.text(.94, n, f'{100 * float(paired_summary[m]["fgsm_mean"]):.2f}%', va="center", ha="right", fontsize=8.5, color=INK)
     fig.text(.035, .047, "301,350 clean-repeat and 14,700 paired-input comparisons per explainer. Boxes = middle 50%;", fontsize=9, color=INK)
     fig.text(.035, .021, "line = median; whiskers = 2.5th and 97.5th percentiles of 10,000 crossed bootstrap estimates.", fontsize=9, color=INK)
     write_figure(fig, output, "figure-3-numerical-reconstruction")

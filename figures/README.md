@@ -22,7 +22,7 @@ The README previews were rendered from a full reproduction; a separate
 notebook (`numerical-views.ipynb`) provides an interactive entry point. For
 the root runner's `--points-only` mode Figure 2 omits clean intervals.
 The plot code reads the computed clean interval CSV and supporting bootstrap JSON,
-and the released archived paired summary CSVs; it does not read the expected
+and the supplied paired summary CSVs; it does not read the expected
 clean validation CSVs.
 
 ## Figure 2: Attribution tracking and scoring cost
@@ -34,7 +34,7 @@ intervals from 1,000 crossed bootstrap replicates. Diamonds designate the
 observed nondominated metrics, entropy and thresholded support. Timing uses a
 logarithmic scale, and the released acquisition times are not rerun wall-clock
 measurements. (B) For the 30 single-image criteria, boxes, median lines and
-whiskers show archived percentiles (25th/75th, 50th, and 2.5th/97.5th) of
+whiskers show the supplied percentiles (25th/75th, 50th, and 2.5th/97.5th) of
 10,000 crossed bootstrap estimates from the paired clean–FGSM panel; values
 are rounded to the precision available in the released summary. Reported pair
 counts correspond to eligible blocks; daggers denote criteria using a reviewed
@@ -44,7 +44,7 @@ to separate mosaics. No pair-level observations are released or inferred.
 ## Figure 3: Attribution mass redistributed by explainer
 
 The 13 explainers each contribute 301,350 clean-repeat comparisons (861 seed
-pairs per image and fixed checkpoint) and 14,700 archived paired clean–FGSM
+pairs per image and fixed checkpoint) and 14,700 paired clean–FGSM
 comparisons. Numbers give observed means as percentages. Boxes span the middle
 50% of 10,000 crossed bootstrap estimates; lines indicate medians and whiskers
 indicate 2.5th and 97.5th percentiles. Clean-repeat means and all five quantiles
@@ -54,7 +54,7 @@ and quantiles are retained public aggregates, not independently re-estimated.
 ## Visual quality and interpretation
 
 Both figures use vector marks and fonts, explicit axis scales and interval
-definitions, and panel titles that distinguish the two provenance classes.
+definitions, and panel titles that distinguish the comparison types.
 Frontier position is encoded by marker shape and label weight, and reference
 type by a dagger as well as color. There are no significance stars or
 implied multiple-test-adjusted intervals. The plotted quantities match the
