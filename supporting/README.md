@@ -2,6 +2,8 @@
 
 This section independently recomputes the clean-repeat TV means and crossed bootstrap. For the other supporting results, it checks arithmetic and consistency of publication-level summaries only. It does **not** reproduce the acquisition of metric scores, timing samples, paired-perturbation observations, or individual-image records.
 
+Browse the [aggregate supporting figures](aggregate-figures/README.md) or the separate [supplementary attribution strip gallery](../supplementary-figures/README.md).
+
 Run with Python 3 and NumPy:
 
 ```sh
@@ -38,4 +40,4 @@ The clean-repeat bootstrap preserves the paper's ordering of the 50 within-class
 - Availability and companion pooled counts, Focus joint coverage/leader/sensitivity summaries and timing intervals cannot be independently inferred from this section's aggregate records. Reproduce verifies arithmetic and printed agreement, not the underlying observation-level eligibility, pairing, or resampling.
 - The localization means and differences are recomputed from pooled sums and counts, but its confidence intervals cannot be resampled from such aggregates. The full-frame exclusion conclusion remains an archived descriptive boolean.
 - The clean-repeat means and bootstrap quantiles are independently recomputed; the second-condition Figure 3 means and quantiles are published pooled summaries. A full observational recomputation of those values would require data outside the release scope.
-- No photographs, attribution maps, transformed image arrays, checkpoint artifacts, individual stress-condition outcomes, operational experiment code, complete logs, or host-local identities are included. Original measurement generation is out of scope.
+- The supporting analysis inputs exclude photographs, original attribution arrays, transformed images, checkpoint artifacts, individual stress-condition outcomes, experiment code, complete logs, and host-local identities. Original measurement generation is out of scope.

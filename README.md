@@ -29,7 +29,7 @@ Both figures use the manuscript's original plotting code.
 
 **Figure 3.** Attribution mass redistribution across explainers. [Figure code and captions](figures/README.md).
 
-[Supplementary figures and captions](supplementary-figures/README.md) provide aggregate results alongside the manuscript figures.
+[Supplementary attribution strip gallery](supplementary-figures/README.md) shows the paired attribution maps for all seven checkpoints. [Aggregate supporting figures](supporting/aggregate-figures/README.md) are indexed separately.
 
 ## Citation and license
 

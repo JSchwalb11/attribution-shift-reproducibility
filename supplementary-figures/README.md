@@ -1,68 +1,35 @@
-# Aggregate supplementary figures
+# Supplementary attribution strip gallery
 
-Four figures from the manuscript's original 13-page supplement, preserved here
-as separate, high-resolution plots. They use the original plotting routines and
-figure-ready numerical aggregates; this is not a new analysis or a rerun of
-experimental measurements. The page numbers below retain the original
-supplement's ordering for provenance.
+The seven checkpoint strips compare attribution to **English springer** on clean and perturbed inputs across 13 explainer configurations. Each column shows the two attribution heatmaps and their observed total variation (TV). The plots use the same color scale; TV is measured on the original maps, not on the displayed tiles.
 
-## 2. Criterion availability
+The strips come from pages 5–11 of the original figure supplement. Heatmaps, labels, TV values, and legends are unchanged. Input photographs and case-setting footers are omitted. Click a strip to open the full-resolution PNG.
 
-[PDF](plots/02-score-availability.pdf) · [Aggregate input](data/availability-by-condition-model-metric.csv) ·
-[Released per-criterion totals](../supporting/data/availability-by-criterion.csv) ·
-[Focus coverage](../supporting/data/focus-coverage.csv)
+## 1. ConvNeXt V2 Nano
 
-![Availability of the 30 individual-image metrics and separate mosaic Focus benchmark](plots/02-score-availability.png)
+[![Paired attribution maps and TV values for ConvNeXt V2 Nano](strips/01-convnext-v2-nano.png)](strips/01-convnext-v2-nano.png)
 
-## 3. Checkpoint tracking and scoring time
+## 2. DINOv2 Small
 
-[PDF](plots/03-checkpoint-tracking-and-time.pdf) · [Tracking and time input](data/native-metric-summary.csv) ·
-[Localization corrections](data/corrected-localization.csv) ·
-[Max Sensitivity correction](data/corrected-maxsensitivity.csv) ·
-[Metric roster](data/metric-roster.csv)
+[![Paired attribution maps and TV values for DINOv2 Small](strips/02-dinov2-small.png)](strips/02-dinov2-small.png)
 
-![Heatmaps of clean rank correlation and recorded scoring time across the seven fixed checkpoints](plots/03-checkpoint-tracking-and-time.png)
+## 3. MobileNetV2
 
-## 4. Clean between-explainer distances
+[![Paired attribution maps and TV values for MobileNetV2](strips/03-mobilenetv2.png)](strips/03-mobilenetv2.png)
 
-[PDF](plots/04-clean-peer-distances.pdf) · [Pooled histogram counts and bins](data/tv-peer-histograms.json) ·
-[Pooled means and counts](data/tv-peer-summaries.csv)
+## 4. ResNet-18
 
-![Pooled distributions of the total variation of clean attribution maps between each explainer and its peers](plots/04-clean-peer-distances.png)
+[![Paired attribution maps and TV values for ResNet-18](strips/04-resnet-18.png)](strips/04-resnet-18.png)
 
-Each of the 1,146,600 unordered map pairs contributes to both endpoint
-explainers. The histogram data contain pooled bin counts, not individual map
-pairs.
+## 5. ResNet-50
 
-## 13. Aggregate mosaic Focus
+[![Paired attribution maps and TV values for ResNet-50](strips/05-resnet-50.png)](strips/05-resnet-50.png)
 
-[PDF](plots/13-mosaic-focus.pdf) · [Aggregate Focus summary](data/focus-summary.csv) ·
-[Released Focus coverage](../supporting/data/focus-coverage.csv)
+## 6. Swin-T
 
-![Focus heatmaps of means for the two mosaic input conditions and the paired change](plots/13-mosaic-focus.png)
+[![Paired attribution maps and TV values for Swin-T](strips/06-swin-t.png)](strips/06-swin-t.png)
 
-## Rebuild and scope
+## 7. ViT-B/16
 
-Install [repository requirements](../requirements.txt), then run from the
-repository root:
+[![Paired attribution maps and TV values for ViT-B/16](strips/07-vit-b-16.png)](strips/07-vit-b-16.png)
 
-```sh
-python supplementary-figures/render.py --output /path/to/supplementary-plots
-```
-
-This reconstructs the same four original aggregate plot designs as PDF and
-300-dpi PNG. The PDF retains vector text and drawing elements, with the
-heatmap rasters embedded at 300 dpi. The copied and subsetted figure inputs are
-documented in [source provenance](source-provenance.json). The separate
-[supporting analysis](../supporting/README.md) describes which numerical
-results can be independently recomputed and which are supplied pooled
-summaries.
-
-Former supplement page 1 was a contents page and is replaced by this index.
-Pages 5–11 (individual attribution-map galleries) and page 12 (example
-photographs, reference regions and individual mosaic case) are intentionally
-omitted. This repository does not redistribute upstream images or individual
-attribution maps, nor does it distribute those example-case visualizations.
-The aggregate Focus and availability evidence is retained above.
-
-See the repository's [data license](../LICENSE-DATA.md) and [code license](../LICENSE).
+[Aggregate supporting figures](../supporting/aggregate-figures/README.md) · [Reproduction documentation](../REPRODUCTION.md)

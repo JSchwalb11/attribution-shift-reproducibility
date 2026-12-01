@@ -61,8 +61,10 @@ The [measurement-version record](design/measurement-versions.md) distinguishes
 the original scoring-cost analysis from the later score-only corrections
 reflected in the final availability and localization summaries.
 
-The reproduction does not repeat original measurement acquisition or
-recreate the individual-image illustration. [Design and source provenance](design/)
-identifies the fixed cohort, configuration roster, source hashes and original
-study-created visible-region annotations. Third-party photographs, upstream
-annotations, attribution maps and model weights are not redistributed.
+The reproduction does not repeat original measurement acquisition. The
+[attribution strip gallery](supplementary-figures/README.md) contains static
+publication illustrations, not inputs to the reproduction.
+[Design and source provenance](design/) identifies the fixed cohort,
+configuration roster, source hashes and original study-created visible-region
+annotations. Third-party photographs, upstream annotations, original
+attribution arrays and model weights are not redistributed.
